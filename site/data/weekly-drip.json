@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-11-29T20:01:14.536Z",
+  "updatedAt": "2026-12-06T19:57:58.089Z",
   "windowDays": 21,
   "methodology": "Fresh YouTube videos are ranked by view velocity, engagement, recency and topical relevance. Channel repetition is limited for variety.",
   "categories": [
@@ -9,246 +9,246 @@
       "description": "Fresh AI workflows, image/video generators, creative agents and practical automation.",
       "topics": [
         {
-          "label": "AI video",
-          "score": 1248.77,
-          "videoCount": 15
-        },
-        {
           "label": "Creative agents",
-          "score": 1236.13,
+          "score": 1370.83,
           "videoCount": 14
         },
         {
-          "label": "ComfyUI",
-          "score": 1230.67,
-          "videoCount": 15
+          "label": "AI video",
+          "score": 1242.85,
+          "videoCount": 14
         },
         {
           "label": "AI design workflow",
-          "score": 1180.76,
+          "score": 1220.98,
+          "videoCount": 13
+        },
+        {
+          "label": "ComfyUI",
+          "score": 1022.84,
           "videoCount": 14
         },
         {
-          "label": "AI creative tools",
-          "score": 1020.03,
-          "videoCount": 10
-        },
-        {
           "label": "Generative image",
-          "score": 976.24,
+          "score": 925.78,
           "videoCount": 12
         },
         {
           "label": "Adobe Firefly",
-          "score": 724.9,
+          "score": 660.11,
           "videoCount": 10
         },
         {
+          "label": "AI creative tools",
+          "score": 590.69,
+          "videoCount": 5
+        },
+        {
           "label": "Local AI",
-          "score": 194.42,
-          "videoCount": 3
+          "score": 212.27,
+          "videoCount": 2
         }
       ],
       "videos": [
         {
-          "videoId": "O0TUapMTfeg",
-          "title": "Create AI Videos with Seedance 2.5 | Black Friday Unlimited Offer | Dreamina Canvas Tutorial",
-          "channelId": "UC9RD8IOgvZug-AKOxPAEsWQ",
-          "channelTitle": "TeckLord Ai",
-          "publishedAt": "2026-11-25T06:02:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/O0TUapMTfeg/maxresdefault.jpg",
-          "durationSeconds": 405,
-          "duration": "6:45",
-          "views": 91991,
-          "likes": 0,
-          "comments": 180,
-          "viewsPerDay": 20073,
-          "score": 142.39,
+          "videoId": "YAcIP9T8KCw",
+          "title": "12 NEW Non-AI Features Adobe Ignored! (Photoshop)",
+          "channelId": "UCMrvLMUITAImCHMOhX88PYQ",
+          "channelTitle": "PiXimperfect",
+          "publishedAt": "2026-12-04T15:02:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/YAcIP9T8KCw/maxresdefault.jpg",
+          "durationSeconds": 1450,
+          "duration": "24:10",
+          "views": 102364,
+          "likes": 1973,
+          "comments": 76,
+          "viewsPerDay": 46412,
+          "score": 174.29,
+          "topics": [
+            "Generative image"
+          ],
+          "primaryTopic": "Generative image",
+          "url": "https://www.youtube.com/watch?v=YAcIP9T8KCw"
+        },
+        {
+          "videoId": "Bd4KmrQm4ik",
+          "title": "I Turned One Product Photo Into 3 AI Ads | Dreamina Canvas + Codex",
+          "channelId": "UCmPLbNbpnnf_tYBRlkPz4nw",
+          "channelTitle": "Alex Nord Ai",
+          "publishedAt": "2026-12-02T14:58:15Z",
+          "thumbnail": "https://i.ytimg.com/vi/Bd4KmrQm4ik/maxresdefault.jpg",
+          "durationSeconds": 543,
+          "duration": "9:03",
+          "views": 29512,
+          "likes": 1965,
+          "comments": 103,
+          "viewsPerDay": 7013,
+          "score": 148.81,
           "topics": [
             "Creative agents"
           ],
           "primaryTopic": "Creative agents",
-          "url": "https://www.youtube.com/watch?v=O0TUapMTfeg"
+          "url": "https://www.youtube.com/watch?v=Bd4KmrQm4ik"
         },
         {
-          "videoId": "h-_Veaob7R0",
-          "title": "Should you choose Video Editing as a Career after AI",
-          "channelId": "UCLaBenjjCHwbd8tuJKouyqA",
-          "channelTitle": "Abhay PS Rajawat",
-          "publishedAt": "2026-11-23T06:00:24Z",
-          "thumbnail": "https://i.ytimg.com/vi/h-_Veaob7R0/maxresdefault.jpg",
-          "durationSeconds": 1060,
-          "duration": "17:40",
-          "views": 105578,
-          "likes": 2673,
-          "comments": 375,
-          "viewsPerDay": 16036,
-          "score": 138.9,
+          "videoId": "whfwD5gySrQ",
+          "title": "I Made Viral Documentary Using Gemini 4 Neon | Free Process | Op Ai",
+          "channelId": "UCEKyOqB9ym_VtJ3Z9xNy_Vw",
+          "channelTitle": "Op Ai",
+          "publishedAt": "2026-12-05T10:30:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/whfwD5gySrQ/maxresdefault.jpg",
+          "durationSeconds": 484,
+          "duration": "8:04",
+          "views": 3492,
+          "likes": 119,
+          "comments": 54,
+          "viewsPerDay": 2504,
+          "score": 146.43,
           "topics": [
             "AI creative tools"
           ],
           "primaryTopic": "AI creative tools",
-          "url": "https://www.youtube.com/watch?v=h-_Veaob7R0"
+          "url": "https://www.youtube.com/watch?v=whfwD5gySrQ"
         },
         {
-          "videoId": "Gu5Vqz1pidc",
-          "title": "I Used Suno to Turn a Visual Idea Into a Complete Song",
-          "channelId": "UCypXkiAYzkq5uPEpQwkjpMQ",
-          "channelTitle": "Lex AI",
-          "publishedAt": "2026-11-26T13:00:24Z",
-          "thumbnail": "https://i.ytimg.com/vi/Gu5Vqz1pidc/maxresdefault.jpg",
-          "durationSeconds": 345,
-          "duration": "5:45",
-          "views": 28586,
-          "likes": 0,
-          "comments": 29,
-          "viewsPerDay": 8683,
-          "score": 136.16,
+          "videoId": "4emEYmyTviE",
+          "title": "🔥 I Directed a TEAM of AI Agents to Create a CINEMATIC Commercial! (TapNow CreativeOS 2.0)",
+          "channelId": "UCRIU2jCBClLkbJ2nYOu0znw",
+          "channelTitle": "James Tech AI⭐",
+          "publishedAt": "2026-12-02T12:27:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/4emEYmyTviE/maxresdefault.jpg",
+          "durationSeconds": 330,
+          "duration": "5:30",
+          "views": 43302,
+          "likes": 951,
+          "comments": 101,
+          "viewsPerDay": 10040,
+          "score": 143.29,
           "topics": [
             "Creative agents"
           ],
           "primaryTopic": "Creative agents",
-          "url": "https://www.youtube.com/watch?v=Gu5Vqz1pidc"
+          "url": "https://www.youtube.com/watch?v=4emEYmyTviE"
         },
         {
-          "videoId": "Ya6ZELfznvY",
-          "title": "MiniMax H3 롱테이크 만드는 법 - 15초 한계를 넘어 컷 없이 1분 40초 이어지는 영상(워크플로 공유)",
-          "channelId": "UCbxWV6MF3RLTbY3AR-9Jukw",
-          "channelTitle": "Deno",
-          "publishedAt": "2026-11-25T04:02:59Z",
-          "thumbnail": "https://i.ytimg.com/vi/Ya6ZELfznvY/maxresdefault.jpg",
-          "durationSeconds": 578,
-          "duration": "9:38",
-          "views": 33236,
-          "likes": 633,
-          "comments": 91,
-          "viewsPerDay": 7124,
-          "score": 135.89,
-          "topics": [
-            "ComfyUI"
-          ],
-          "primaryTopic": "ComfyUI",
-          "url": "https://www.youtube.com/watch?v=Ya6ZELfznvY"
-        },
-        {
-          "videoId": "iBhPBnKFvIo",
-          "title": "I Made a Cinematic Short Film With AI | Framia Tutorial",
-          "channelId": "UCqib7wwPwWSieuHXlIAnY3g",
-          "channelTitle": "Keibron Studio",
-          "publishedAt": "2026-11-26T08:50:18Z",
-          "thumbnail": "https://i.ytimg.com/vi/iBhPBnKFvIo/sddefault.jpg",
-          "durationSeconds": 634,
-          "duration": "10:34",
-          "views": 7725,
-          "likes": 300,
-          "comments": 25,
-          "viewsPerDay": 2229,
-          "score": 133.77,
-          "topics": [
-            "AI creative tools"
-          ],
-          "primaryTopic": "AI creative tools",
-          "url": "https://www.youtube.com/watch?v=iBhPBnKFvIo"
-        },
-        {
-          "videoId": "KVj64kZBA0c",
-          "title": "CapCut Marketing Tutorial: AI Ad Maker to Finished Ad | Dreamina × CapCut PC",
-          "channelId": "UC8Zpy_kM_vui0A_5bDtPt_w",
-          "channelTitle": "Crypto Beast",
-          "publishedAt": "2026-11-26T12:11:35Z",
-          "thumbnail": "https://i.ytimg.com/vi/KVj64kZBA0c/maxresdefault.jpg",
-          "durationSeconds": 491,
-          "duration": "8:11",
-          "views": 9422,
-          "likes": 217,
-          "comments": 50,
-          "viewsPerDay": 2833,
-          "score": 132.99,
-          "topics": [
-            "AI creative tools"
-          ],
-          "primaryTopic": "AI creative tools",
-          "url": "https://www.youtube.com/watch?v=KVj64kZBA0c"
-        },
-        {
-          "videoId": "_FIrFtkzZZ8",
-          "title": "Top 5 AI Tools Every Content Creator Needs",
-          "channelId": "UC9ne0gWZAdZxFg_7I95PrDQ",
-          "channelTitle": "Anna AI Lab",
-          "publishedAt": "2026-11-23T16:42:22Z",
-          "thumbnail": "https://i.ytimg.com/vi/_FIrFtkzZZ8/maxresdefault.jpg",
-          "durationSeconds": 397,
-          "duration": "6:37",
-          "views": 32720,
-          "likes": 884,
-          "comments": 191,
-          "viewsPerDay": 5331,
-          "score": 129.72,
-          "topics": [
-            "AI creative tools"
-          ],
-          "primaryTopic": "AI creative tools",
-          "url": "https://www.youtube.com/watch?v=_FIrFtkzZZ8"
-        },
-        {
-          "videoId": "Jz4QT0vH-MU",
-          "title": "Give Me 10 Minutes and I'll Make Claude Code 100x Smarter",
-          "channelId": "UCOXRjenlq9PmlTqd_JhAbMQ",
-          "channelTitle": "Eric Tech",
-          "publishedAt": "2026-11-22T18:35:17Z",
-          "thumbnail": "https://i.ytimg.com/vi/Jz4QT0vH-MU/maxresdefault.jpg",
-          "durationSeconds": 598,
-          "duration": "9:58",
-          "views": 104588,
-          "likes": 697,
-          "comments": 23,
-          "viewsPerDay": 14815,
-          "score": 126.08,
-          "topics": [
-            "Creative agents"
-          ],
-          "primaryTopic": "Creative agents",
-          "url": "https://www.youtube.com/watch?v=Jz4QT0vH-MU"
-        },
-        {
-          "videoId": "CCFNYANLKGk",
-          "title": "2026 어도비 역대급 AI 신기능 총정리, 파이어플라이 플랜 모드부터 개체 편집·텍스트 편집까지 직접 써 봤습니다",
-          "channelId": "UCxj3eVTAv9KLdrowXcuCFDQ",
-          "channelTitle": "빌더 조쉬 Builder Josh",
-          "publishedAt": "2026-11-24T09:00:39Z",
-          "thumbnail": "https://i.ytimg.com/vi/CCFNYANLKGk/maxresdefault.jpg",
-          "durationSeconds": 706,
-          "duration": "11:46",
-          "views": 45268,
-          "likes": 10,
-          "comments": 2,
-          "viewsPerDay": 8293,
-          "score": 124.56,
-          "topics": [
-            "Adobe Firefly"
-          ],
-          "primaryTopic": "Adobe Firefly",
-          "url": "https://www.youtube.com/watch?v=CCFNYANLKGk"
-        },
-        {
-          "videoId": "jc0Qh09Qrlo",
-          "title": "Claude + Blender Is The Best Way To Make AI Commercials",
-          "channelId": "UCtl41tYr_EToUfGLzGgIckQ",
-          "channelTitle": "Thomas Lundström",
-          "publishedAt": "2026-11-20T15:04:26Z",
-          "thumbnail": "https://i.ytimg.com/vi/jc0Qh09Qrlo/maxresdefault.jpg",
-          "durationSeconds": 1010,
-          "duration": "16:50",
-          "views": 205883,
-          "likes": 3774,
-          "comments": 254,
-          "viewsPerDay": 22364,
-          "score": 122.94,
+          "videoId": "aI3GJhX8rQs",
+          "title": "Claude Fable 5.2 Makes Insane Motion Graphics! (Full Workflow)",
+          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
+          "channelTitle": "Higgsfield AI",
+          "publishedAt": "2026-11-30T16:35:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/aI3GJhX8rQs/maxresdefault.jpg",
+          "durationSeconds": 736,
+          "duration": "12:16",
+          "views": 177530,
+          "likes": 2709,
+          "comments": 58,
+          "viewsPerDay": 28909,
+          "score": 143,
           "topics": [
             "AI design workflow"
           ],
           "primaryTopic": "AI design workflow",
-          "url": "https://www.youtube.com/watch?v=jc0Qh09Qrlo"
+          "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs"
+        },
+        {
+          "videoId": "Pv8mdNST8zM",
+          "title": "ChatGPT Can Now Create AI Videos with CapCut",
+          "channelId": "UCSnhAS-Tcjw45OgpOtS5sUw",
+          "channelTitle": "Shark Numbers",
+          "publishedAt": "2026-11-28T07:48:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/Pv8mdNST8zM/maxresdefault.jpg",
+          "durationSeconds": 900,
+          "duration": "15:00",
+          "views": 513574,
+          "likes": 14114,
+          "comments": 396,
+          "viewsPerDay": 60372,
+          "score": 141.36,
+          "topics": [
+            "AI video"
+          ],
+          "primaryTopic": "AI video",
+          "url": "https://www.youtube.com/watch?v=Pv8mdNST8zM"
+        },
+        {
+          "videoId": "q_xzWupunSY",
+          "title": "How a Faceless Channel Makes $120/Day (Built in 2 Hours with AI)",
+          "channelId": "UCldnLLYMXEISsAtGEV7UPzQ",
+          "channelTitle": "Sanji Nai-Chien",
+          "publishedAt": "2026-11-30T11:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/q_xzWupunSY/maxresdefault.jpg",
+          "durationSeconds": 920,
+          "duration": "15:20",
+          "views": 135954,
+          "likes": 2582,
+          "comments": 113,
+          "viewsPerDay": 21332,
+          "score": 139.47,
+          "topics": [
+            "AI video"
+          ],
+          "primaryTopic": "AI video",
+          "url": "https://www.youtube.com/watch?v=q_xzWupunSY"
+        },
+        {
+          "videoId": "o6lUQ4xvoI8",
+          "title": "Create Professional AI Videos Without Complex Workflows! | RunningHub AI Tutorial",
+          "channelId": "UC9RD8IOgvZug-AKOxPAEsWQ",
+          "channelTitle": "TeckLord Ai",
+          "publishedAt": "2026-12-03T04:41:03Z",
+          "thumbnail": "https://i.ytimg.com/vi/o6lUQ4xvoI8/maxresdefault.jpg",
+          "durationSeconds": 464,
+          "duration": "7:44",
+          "views": 35227,
+          "likes": 0,
+          "comments": 101,
+          "viewsPerDay": 9686,
+          "score": 137.68,
+          "topics": [
+            "AI creative tools"
+          ],
+          "primaryTopic": "AI creative tools",
+          "url": "https://www.youtube.com/watch?v=o6lUQ4xvoI8"
+        },
+        {
+          "videoId": "OG9lvASAAes",
+          "title": "ComfyUI Can Now Build Entire Websites! Free, Local AI, One Prompt",
+          "channelId": "UCXClq3pt-M2_uiEvicCs7mQ",
+          "channelTitle": "Vladimir Chopine [GeekatPlay]",
+          "publishedAt": "2026-12-06T14:36:53Z",
+          "thumbnail": "https://i.ytimg.com/vi/OG9lvASAAes/maxresdefault.jpg",
+          "durationSeconds": 637,
+          "duration": "10:37",
+          "views": 907,
+          "likes": 31,
+          "comments": 0,
+          "viewsPerDay": 1814,
+          "score": 134.58,
+          "topics": [
+            "Local AI"
+          ],
+          "primaryTopic": "Local AI",
+          "url": "https://www.youtube.com/watch?v=OG9lvASAAes"
+        },
+        {
+          "videoId": "V7jpkZ-apSE",
+          "title": "I Made a Cinematic AI Film With ONE AI Agent! (fal.ai)",
+          "channelId": "UC3JizzWBByz7-IpN5wm70gg",
+          "channelTitle": "AI DOTHA",
+          "publishedAt": "2026-12-01T17:34:46Z",
+          "thumbnail": "https://i.ytimg.com/vi/V7jpkZ-apSE/maxresdefault.jpg",
+          "durationSeconds": 552,
+          "duration": "9:12",
+          "views": 19187,
+          "likes": 711,
+          "comments": 52,
+          "viewsPerDay": 3763,
+          "score": 132.03,
+          "topics": [
+            "AI creative tools"
+          ],
+          "primaryTopic": "AI creative tools",
+          "url": "https://www.youtube.com/watch?v=V7jpkZ-apSE"
         }
       ]
     },
@@ -259,66 +259,46 @@
       "topics": [
         {
           "label": "Mockups",
-          "score": 664.89,
+          "score": 514.54,
           "videoCount": 8
         },
         {
           "label": "Brand identity",
-          "score": 636.7,
-          "videoCount": 9
-        },
-        {
-          "label": "Photoshop",
-          "score": 573.65,
-          "videoCount": 8
-        },
-        {
-          "label": "Illustrator",
-          "score": 441.51,
+          "score": 379.19,
           "videoCount": 6
         },
         {
+          "label": "Photoshop",
+          "score": 274.98,
+          "videoCount": 5
+        },
+        {
           "label": "Logo design",
-          "score": 357.3,
+          "score": 262.91,
           "videoCount": 3
         },
         {
           "label": "Typography",
-          "score": 339.19,
+          "score": 181.02,
           "videoCount": 3
         },
         {
           "label": "Affinity",
-          "score": 293.24,
-          "videoCount": 6
+          "score": 82.2,
+          "videoCount": 2
         },
         {
           "label": "Digital illustration",
-          "score": 146.83,
-          "videoCount": 2
+          "score": 66.78,
+          "videoCount": 1
+        },
+        {
+          "label": "Illustrator",
+          "score": 57.82,
+          "videoCount": 1
         }
       ],
       "videos": [
-        {
-          "videoId": "7Bsf0jUirSQ",
-          "title": "Pacdora AI Tutorial 2026 🔥 | Create Professional 3D Product Packaging & Mockups with AI",
-          "channelId": "UC3bqTp9tA7trAiG8CcDNMGA",
-          "channelTitle": "Freazy AI",
-          "publishedAt": "2026-11-29T05:26:33Z",
-          "thumbnail": "https://i.ytimg.com/vi/7Bsf0jUirSQ/maxresdefault.jpg",
-          "durationSeconds": 151,
-          "duration": "2:31",
-          "views": 12773,
-          "likes": 965,
-          "comments": 106,
-          "viewsPerDay": 21025,
-          "score": 181.97,
-          "topics": [
-            "Mockups"
-          ],
-          "primaryTopic": "Mockups",
-          "url": "https://www.youtube.com/watch?v=7Bsf0jUirSQ"
-        },
         {
           "videoId": "6JkQlMufzGE",
           "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
@@ -328,11 +308,11 @@
           "thumbnail": "https://i.ytimg.com/vi/6JkQlMufzGE/maxresdefault.jpg",
           "durationSeconds": 1069,
           "duration": "17:49",
-          "views": 82996,
-          "likes": 1419,
-          "comments": 35,
-          "viewsPerDay": 41641,
-          "score": 172.48,
+          "views": 161433,
+          "likes": 2537,
+          "comments": 47,
+          "viewsPerDay": 17955,
+          "score": 120.35,
           "topics": [
             "Logo design"
           ],
@@ -340,44 +320,64 @@
           "url": "https://www.youtube.com/watch?v=6JkQlMufzGE"
         },
         {
-          "videoId": "gy-BucMzrfE",
-          "title": "Motion Graphics Masterclass in Adobe After Effects (Stream 56) | Learn Motion Design Step by Step",
-          "channelId": "UC-ZAB3XtIrjFCFTjnR0sJ3g",
-          "channelTitle": "Ag Motion Designs",
-          "publishedAt": "2026-11-29T03:23:14Z",
-          "thumbnail": "https://i.ytimg.com/vi/gy-BucMzrfE/maxresdefault.jpg",
-          "durationSeconds": 5566,
-          "duration": "1:32:46",
-          "views": 2186,
-          "likes": 67,
-          "comments": 3,
-          "viewsPerDay": 3154,
-          "score": 143.21,
+          "videoId": "rwLkFCTGqUg",
+          "title": "Kittl + AI Agents: The Fastest Way to Build Your Print on Demand Shop",
+          "channelId": "UCXq21-5vkOqtjEGlXB3tRig",
+          "channelTitle": "Kittl",
+          "publishedAt": "2026-12-03T13:30:22Z",
+          "thumbnail": "https://i.ytimg.com/vi/rwLkFCTGqUg/maxresdefault.jpg",
+          "durationSeconds": 828,
+          "duration": "13:48",
+          "views": 3410,
+          "likes": 107,
+          "comments": 7,
+          "viewsPerDay": 1043,
+          "score": 119.57,
           "topics": [
-            "Typography"
+            "Mockups"
           ],
-          "primaryTopic": "Typography",
-          "url": "https://www.youtube.com/watch?v=gy-BucMzrfE"
+          "primaryTopic": "Mockups",
+          "url": "https://www.youtube.com/watch?v=rwLkFCTGqUg"
         },
         {
-          "videoId": "xlF-p_ae7MQ",
-          "title": "LIVE with EllyMae - Silhouette Tutorial: Font Creator Tool - Basics and Beyond",
-          "channelId": "UCwJfkJvm2MxkFeRw07K3wzQ",
-          "channelTitle": "SilhouetteSecrets.com",
-          "publishedAt": "2026-11-29T11:31:50Z",
-          "thumbnail": "https://i.ytimg.com/vi/xlF-p_ae7MQ/maxresdefault.jpg",
-          "durationSeconds": 7074,
-          "duration": "1:57:54",
-          "views": 555,
-          "likes": 25,
-          "comments": 0,
-          "viewsPerDay": 1110,
-          "score": 131.77,
+          "videoId": "7Bsf0jUirSQ",
+          "title": "Pacdora AI Tutorial 2026 🔥 | Create Professional 3D Product Packaging & Mockups with AI",
+          "channelId": "UC3bqTp9tA7trAiG8CcDNMGA",
+          "channelTitle": "Freazy AI",
+          "publishedAt": "2026-11-29T05:26:33Z",
+          "thumbnail": "https://i.ytimg.com/vi/7Bsf0jUirSQ/maxresdefault.jpg",
+          "durationSeconds": 151,
+          "duration": "2:31",
+          "views": 12877,
+          "likes": 961,
+          "comments": 103,
+          "viewsPerDay": 1693,
+          "score": 112.37,
           "topics": [
-            "Typography"
+            "Mockups"
           ],
-          "primaryTopic": "Typography",
-          "url": "https://www.youtube.com/watch?v=xlF-p_ae7MQ"
+          "primaryTopic": "Mockups",
+          "url": "https://www.youtube.com/watch?v=7Bsf0jUirSQ"
+        },
+        {
+          "videoId": "iimhqOn6N0Y",
+          "title": "Let’s Design a Brand for a REAL client | Brand Identity Design Process",
+          "channelId": "UCFxuPJeC1gfdCuWitNWtUOg",
+          "channelTitle": "Laia | Brand & Web Designer",
+          "publishedAt": "2026-11-27T14:46:36Z",
+          "thumbnail": "https://i.ytimg.com/vi/iimhqOn6N0Y/maxresdefault.jpg",
+          "durationSeconds": 702,
+          "duration": "11:42",
+          "views": 15142,
+          "likes": 357,
+          "comments": 23,
+          "viewsPerDay": 1643,
+          "score": 95.85,
+          "topics": [
+            "Brand identity"
+          ],
+          "primaryTopic": "Brand identity",
+          "url": "https://www.youtube.com/watch?v=iimhqOn6N0Y"
         },
         {
           "videoId": "DdePLUrzTA4",
@@ -388,17 +388,77 @@
           "thumbnail": "https://i.ytimg.com/vi/DdePLUrzTA4/maxresdefault.jpg",
           "durationSeconds": 1358,
           "duration": "22:38",
-          "views": 34864,
-          "likes": 314,
-          "comments": 22,
-          "viewsPerDay": 5458,
-          "score": 122.99,
+          "views": 54158,
+          "likes": 461,
+          "comments": 24,
+          "viewsPerDay": 4046,
+          "score": 82.31,
           "topics": [
             "Brand identity",
             "Logo design"
           ],
           "primaryTopic": "Brand identity",
           "url": "https://www.youtube.com/watch?v=DdePLUrzTA4"
+        },
+        {
+          "videoId": "xlF-p_ae7MQ",
+          "title": "LIVE with EllyMae - Silhouette Tutorial: Font Creator Tool - Basics and Beyond",
+          "channelId": "UCwJfkJvm2MxkFeRw07K3wzQ",
+          "channelTitle": "SilhouetteSecrets.com",
+          "publishedAt": "2026-11-29T11:31:50Z",
+          "thumbnail": "https://i.ytimg.com/vi/xlF-p_ae7MQ/maxresdefault.jpg",
+          "durationSeconds": 7074,
+          "duration": "1:57:54",
+          "views": 998,
+          "likes": 35,
+          "comments": 2,
+          "viewsPerDay": 136,
+          "score": 79.29,
+          "topics": [
+            "Typography"
+          ],
+          "primaryTopic": "Typography",
+          "url": "https://www.youtube.com/watch?v=xlF-p_ae7MQ"
+        },
+        {
+          "videoId": "OmUxoIU69Pk",
+          "title": "How I SKETCH in Ibispaint",
+          "channelId": "UCcGEpumTSyFtPaoGiKiT0qg",
+          "channelTitle": "Fungzau",
+          "publishedAt": "2026-11-16T13:00:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/OmUxoIU69Pk/maxresdefault.jpg",
+          "durationSeconds": 625,
+          "duration": "10:25",
+          "views": 55262,
+          "likes": 2611,
+          "comments": 64,
+          "viewsPerDay": 2724,
+          "score": 66.78,
+          "topics": [
+            "Digital illustration"
+          ],
+          "primaryTopic": "Digital illustration",
+          "url": "https://www.youtube.com/watch?v=OmUxoIU69Pk"
+        },
+        {
+          "videoId": "7mp-pASgYJs",
+          "title": "You Don't Need Studio Lights Anymore? Photoshop Relight Tool 🔥",
+          "channelId": "UCqpkF8RZQ_ldwnlxEPZxkEQ",
+          "channelTitle": "Nour Art",
+          "publishedAt": "2026-11-23T14:16:36Z",
+          "thumbnail": "https://i.ytimg.com/vi/7mp-pASgYJs/maxresdefault.jpg",
+          "durationSeconds": 882,
+          "duration": "14:42",
+          "views": 5718,
+          "likes": 85,
+          "comments": 3,
+          "viewsPerDay": 432,
+          "score": 62.12,
+          "topics": [
+            "Photoshop"
+          ],
+          "primaryTopic": "Photoshop",
+          "url": "https://www.youtube.com/watch?v=7mp-pASgYJs"
         },
         {
           "videoId": "alnWG0Jz9aA",
@@ -409,11 +469,11 @@
           "thumbnail": "https://i.ytimg.com/vi/alnWG0Jz9aA/maxresdefault.jpg",
           "durationSeconds": 194,
           "duration": "3:14",
-          "views": 3218,
-          "likes": 81,
-          "comments": 3,
-          "viewsPerDay": 532,
-          "score": 96.27,
+          "views": 3679,
+          "likes": 88,
+          "comments": 4,
+          "viewsPerDay": 282,
+          "score": 61.77,
           "topics": [
             "Mockups"
           ],
@@ -421,86 +481,24 @@
           "url": "https://www.youtube.com/watch?v=alnWG0Jz9aA"
         },
         {
-          "videoId": "_X7KQVwsn9U",
-          "title": "How to Make Studio-Quality AI Animation (Full Guide)",
-          "channelId": "UCKBj5HPTd64zoQmkGNseKUw",
-          "channelTitle": "Jack Vs. AI",
-          "publishedAt": "2026-11-15T14:30:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/_X7KQVwsn9U/maxresdefault.jpg",
-          "durationSeconds": 1113,
-          "duration": "18:33",
-          "views": 553958,
-          "likes": 5766,
-          "comments": 213,
-          "viewsPerDay": 38930,
-          "score": 93.71,
+          "videoId": "9U0W6FRNI7E",
+          "title": "NEW Layout Techniques That Feel Like Cheating!",
+          "channelId": "UCoeJKtPJLoIBqWq4o8TDLpA",
+          "channelTitle": "Satori Graphics",
+          "publishedAt": "2026-11-17T12:00:21Z",
+          "thumbnail": "https://i.ytimg.com/vi/9U0W6FRNI7E/maxresdefault.jpg",
+          "durationSeconds": 724,
+          "duration": "12:04",
+          "views": 46579,
+          "likes": 906,
+          "comments": 19,
+          "viewsPerDay": 2409,
+          "score": 60.25,
           "topics": [
-            "Illustrator"
+            "Logo design"
           ],
-          "primaryTopic": "Illustrator",
-          "url": "https://www.youtube.com/watch?v=_X7KQVwsn9U"
-        },
-        {
-          "videoId": "KFqJ-h1IN8E",
-          "title": "Design Like a Pro: @Kittldesign Workflow for Printify Products!",
-          "channelId": "UCD-mPjd8cN3qjoxcE-_Fr5g",
-          "channelTitle": "Printify",
-          "publishedAt": "2026-11-21T18:15:17Z",
-          "thumbnail": "https://i.ytimg.com/vi/KFqJ-h1IN8E/maxresdefault.jpg",
-          "durationSeconds": 3153,
-          "duration": "52:33",
-          "views": 3004,
-          "likes": 106,
-          "comments": 9,
-          "viewsPerDay": 372,
-          "score": 88.95,
-          "topics": [
-            "Mockups"
-          ],
-          "primaryTopic": "Mockups",
-          "url": "https://www.youtube.com/watch?v=KFqJ-h1IN8E"
-        },
-        {
-          "videoId": "2t8KKZ2pU4A",
-          "title": "Photoshop 2027: Top 21 New Features with Pros & Cons!",
-          "channelId": "UCMrvLMUITAImCHMOhX88PYQ",
-          "channelTitle": "PiXimperfect",
-          "publishedAt": "2026-11-13T15:00:01Z",
-          "thumbnail": "https://i.ytimg.com/vi/2t8KKZ2pU4A/maxresdefault.jpg",
-          "durationSeconds": 1746,
-          "duration": "29:06",
-          "views": 456330,
-          "likes": 5971,
-          "comments": 353,
-          "viewsPerDay": 28152,
-          "score": 85.52,
-          "topics": [
-            "Photoshop",
-            "Illustrator",
-            "Mockups"
-          ],
-          "primaryTopic": "Photoshop",
-          "url": "https://www.youtube.com/watch?v=2t8KKZ2pU4A"
-        },
-        {
-          "videoId": "Uptf8_5nmAQ",
-          "title": "Design Like a Pro! Creating Social Media Post from Start to Finish ",
-          "channelId": "UCHUKFIqUEmr6BFWmEOqa19w",
-          "channelTitle": "GraphiqVibe",
-          "publishedAt": "2026-11-17T12:30:38Z",
-          "thumbnail": "https://i.ytimg.com/vi/Uptf8_5nmAQ/maxresdefault.jpg",
-          "durationSeconds": 1364,
-          "duration": "22:44",
-          "views": 28953,
-          "likes": 807,
-          "comments": 40,
-          "viewsPerDay": 2351,
-          "score": 85.3,
-          "topics": [
-            "Brand identity"
-          ],
-          "primaryTopic": "Brand identity",
-          "url": "https://www.youtube.com/watch?v=Uptf8_5nmAQ"
+          "primaryTopic": "Logo design",
+          "url": "https://www.youtube.com/watch?v=9U0W6FRNI7E"
         }
       ]
     },
@@ -510,246 +508,246 @@
       "description": "Blender, Cinema 4D, Unreal, modeling, rendering, rigging and motion workflows.",
       "topics": [
         {
-          "label": "Character animation",
-          "score": 1397.07,
+          "label": "Motion design",
+          "score": 1740.22,
           "videoCount": 15
         },
         {
-          "label": "Motion design",
-          "score": 1366.54,
+          "label": "Character animation",
+          "score": 1288.3,
           "videoCount": 15
         },
         {
           "label": "Rendering",
-          "score": 1244.81,
+          "score": 1274.57,
           "videoCount": 13
         },
         {
           "label": "Blender",
-          "score": 1187.79,
-          "videoCount": 14
-        },
-        {
-          "label": "3D modeling",
-          "score": 957.17,
-          "videoCount": 11
-        },
-        {
-          "label": "Unreal for artists",
-          "score": 918.82,
-          "videoCount": 12
+          "score": 1195.69,
+          "videoCount": 13
         },
         {
           "label": "Geometry Nodes",
-          "score": 912.05,
-          "videoCount": 11
+          "score": 899.61,
+          "videoCount": 10
+        },
+        {
+          "label": "3D modeling",
+          "score": 863.45,
+          "videoCount": 10
+        },
+        {
+          "label": "Unreal for artists",
+          "score": 802.02,
+          "videoCount": 12
         },
         {
           "label": "Cinema 4D",
-          "score": 246.79,
+          "score": 259.42,
           "videoCount": 3
         }
       ],
       "videos": [
         {
-          "videoId": "hPF7CR5yMiM",
-          "title": "Creating AI Videos with Blender and the Seedance 2.5 API",
-          "channelId": "UCp1mMtCnO_11BC4dbGv4BSA",
-          "channelTitle": "Eigi and AI",
-          "publishedAt": "2026-11-28T10:15:53Z",
-          "thumbnail": "https://i.ytimg.com/vi/hPF7CR5yMiM/maxresdefault.jpg",
-          "durationSeconds": 631,
-          "duration": "10:31",
-          "views": 45320,
-          "likes": 1076,
-          "comments": 68,
-          "viewsPerDay": 32219,
-          "score": 175.11,
+          "videoId": "H5YzNSF2j0U",
+          "title": "The Secret Workflow That Makes Claude a 3D Genius",
+          "channelId": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+          "channelTitle": "Chase AI",
+          "publishedAt": "2026-12-04T18:27:38Z",
+          "thumbnail": "https://i.ytimg.com/vi/H5YzNSF2j0U/maxresdefault.jpg",
+          "durationSeconds": 907,
+          "duration": "15:07",
+          "views": 96896,
+          "likes": 2260,
+          "comments": 143,
+          "viewsPerDay": 46971,
+          "score": 177.62,
           "topics": [
             "Rendering"
           ],
           "primaryTopic": "Rendering",
-          "url": "https://www.youtube.com/watch?v=hPF7CR5yMiM"
+          "url": "https://www.youtube.com/watch?v=H5YzNSF2j0U"
         },
         {
-          "videoId": "GrFez9F0TF4",
-          "title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
-          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
-          "channelTitle": "Higgsfield AI",
-          "publishedAt": "2026-11-27T09:55:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/GrFez9F0TF4/maxresdefault.jpg",
-          "durationSeconds": 650,
-          "duration": "10:50",
-          "views": 121723,
-          "likes": 2154,
-          "comments": 62,
-          "viewsPerDay": 50284,
-          "score": 173.47,
+          "videoId": "JmR5zS42Bt8",
+          "title": "How I Make ANY Style of Viral 3D Shorts with Antigravity for Free (Like Zelva Studios, Rick Clips)",
+          "channelId": "UCggu5KX1ZqFa2Ya4rAl6Inw",
+          "channelTitle": "Goretska AI",
+          "publishedAt": "2026-11-30T23:58:15Z",
+          "thumbnail": "https://i.ytimg.com/vi/JmR5zS42Bt8/maxresdefault.jpg",
+          "durationSeconds": 1345,
+          "duration": "22:25",
+          "views": 802213,
+          "likes": 22455,
+          "comments": 7353,
+          "viewsPerDay": 137524,
+          "score": 176.58,
+          "topics": [
+            "Motion design"
+          ],
+          "primaryTopic": "Motion design",
+          "url": "https://www.youtube.com/watch?v=JmR5zS42Bt8"
+        },
+        {
+          "videoId": "RUvBl4vH3OQ",
+          "title": "I Built a FREE App CapCut Should Be Scared Of",
+          "channelId": "UCXInvftYGG-B39hMHvN6mxw",
+          "channelTitle": "Davinci",
+          "publishedAt": "2026-12-01T12:33:28Z",
+          "thumbnail": "https://i.ytimg.com/vi/RUvBl4vH3OQ/maxresdefault.jpg",
+          "durationSeconds": 659,
+          "duration": "10:59",
+          "views": 560433,
+          "likes": 14187,
+          "comments": 4331,
+          "viewsPerDay": 105566,
+          "score": 174.76,
+          "topics": [
+            "Motion design"
+          ],
+          "primaryTopic": "Motion design",
+          "url": "https://www.youtube.com/watch?v=RUvBl4vH3OQ"
+        },
+        {
+          "videoId": "7Y656bMpANs",
+          "title": "7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations",
+          "channelId": "UCuyTqd701wPfaLRJY2C_4_A",
+          "channelTitle": "RandomAI",
+          "publishedAt": "2026-12-02T11:17:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/7Y656bMpANs/maxresdefault.jpg",
+          "durationSeconds": 847,
+          "duration": "14:07",
+          "views": 244952,
+          "likes": 5542,
+          "comments": 113,
+          "viewsPerDay": 56163,
+          "score": 165.71,
+          "topics": [
+            "Motion design"
+          ],
+          "primaryTopic": "Motion design",
+          "url": "https://www.youtube.com/watch?v=7Y656bMpANs"
+        },
+        {
+          "videoId": "58TA9oXJx_o",
+          "title": "From 2D to 3D with AI! (VARCO 3D + Flow Agent)",
+          "channelId": "UC51g2r_bWOQq-7Y-VwU9sYA",
+          "channelTitle": "Kingy AI",
+          "publishedAt": "2026-12-02T19:20:29Z",
+          "thumbnail": "https://i.ytimg.com/vi/58TA9oXJx_o/maxresdefault.jpg",
+          "durationSeconds": 547,
+          "duration": "9:07",
+          "views": 142796,
+          "likes": 48,
+          "comments": 47,
+          "viewsPerDay": 35467,
+          "score": 152.17,
           "topics": [
             "Character animation"
           ],
           "primaryTopic": "Character animation",
-          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4"
+          "url": "https://www.youtube.com/watch?v=58TA9oXJx_o"
         },
         {
-          "videoId": "Hx-RuLBTvCk",
-          "title": "Claude + Unreal Engine Made Ultra-Realistic 3D for Our Documentary (Full Workflow)",
-          "channelId": "UC83hLbBO7QHqwmDqpp4plSQ",
-          "channelTitle": "Lume Media",
-          "publishedAt": "2026-11-26T15:00:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/Hx-RuLBTvCk/maxresdefault.jpg",
-          "durationSeconds": 776,
-          "duration": "12:56",
-          "views": 40928,
-          "likes": 851,
-          "comments": 77,
-          "viewsPerDay": 12753,
-          "score": 151.56,
+          "videoId": "aI3GJhX8rQs",
+          "title": "Claude Fable 5.2 Makes Insane Motion Graphics! (Full Workflow)",
+          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
+          "channelTitle": "Higgsfield AI",
+          "publishedAt": "2026-11-30T16:35:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/aI3GJhX8rQs/maxresdefault.jpg",
+          "durationSeconds": 736,
+          "duration": "12:16",
+          "views": 177530,
+          "likes": 2709,
+          "comments": 58,
+          "viewsPerDay": 28909,
+          "score": 143,
+          "topics": [
+            "Motion design"
+          ],
+          "primaryTopic": "Motion design",
+          "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs"
+        },
+        {
+          "videoId": "sVPSnXcIRHU",
+          "title": "Why Every Environment Artist Swears by the Grid",
+          "channelId": "UCCsmLi9hhpDmTiPS_r1rHIg",
+          "channelTitle": "Grit Gaming",
+          "publishedAt": "2026-12-04T12:00:38Z",
+          "thumbnail": "https://i.ytimg.com/vi/sVPSnXcIRHU/maxresdefault.jpg",
+          "durationSeconds": 747,
+          "duration": "12:27",
+          "views": 7750,
+          "likes": 221,
+          "comments": 46,
+          "viewsPerDay": 3324,
+          "score": 142.46,
           "topics": [
             "Unreal for artists"
           ],
           "primaryTopic": "Unreal for artists",
-          "url": "https://www.youtube.com/watch?v=Hx-RuLBTvCk"
+          "url": "https://www.youtube.com/watch?v=sVPSnXcIRHU"
         },
         {
-          "videoId": "hrWbPu2_Tcc",
-          "title": "GILA! Bikin Video AI 99 Gaya Berbeda Pakai 1 Skill Gratis Ini - Tutorial Animasi Claude Gratis",
-          "channelId": "UCzVOqSAF6NfaOTBnP7JX9dg",
-          "channelTitle": "Ridwan Tamami",
-          "publishedAt": "2026-11-25T01:10:13Z",
-          "thumbnail": "https://i.ytimg.com/vi/hrWbPu2_Tcc/maxresdefault.jpg",
-          "durationSeconds": 930,
-          "duration": "15:30",
-          "views": 100383,
-          "likes": 1920,
-          "comments": 268,
-          "viewsPerDay": 20976,
-          "score": 149.98,
+          "videoId": "N-vO8lhdxS4",
+          "title": "Seriously, Watch This Before You Design Anything With Claude Again",
+          "channelId": "UCoy6cTJ7Tg0dqS-DI-_REsA",
+          "channelTitle": "Chase AI",
+          "publishedAt": "2026-11-29T22:23:53Z",
+          "thumbnail": "https://i.ytimg.com/vi/N-vO8lhdxS4/maxresdefault.jpg",
+          "durationSeconds": 627,
+          "duration": "10:27",
+          "views": 219775,
+          "likes": 4146,
+          "comments": 52,
+          "viewsPerDay": 31857,
+          "score": 140.86,
           "topics": [
             "Motion design"
           ],
           "primaryTopic": "Motion design",
-          "url": "https://www.youtube.com/watch?v=hrWbPu2_Tcc"
+          "url": "https://www.youtube.com/watch?v=N-vO8lhdxS4"
         },
         {
-          "videoId": "azPdwe2x-No",
-          "title": "Stylized Millie V2 Speed model!",
-          "channelId": "UC-U4vEoz-jyD_QovRFGYtpQ",
-          "channelTitle": "BoltTheMan",
-          "publishedAt": "2026-11-23T20:12:17Z",
-          "thumbnail": "https://i.ytimg.com/vi/azPdwe2x-No/maxresdefault.jpg",
-          "durationSeconds": 918,
-          "duration": "15:18",
-          "views": 55451,
-          "likes": 1771,
-          "comments": 79,
-          "viewsPerDay": 9253,
-          "score": 136.18,
+          "videoId": "Tq1R-RWzgVQ",
+          "title": "Crazy Camera Culling - Blender",
+          "channelId": "UCy1f4m64dwCwk8CBZ_vHfPg",
+          "channelTitle": "CGMatter",
+          "publishedAt": "2026-12-02T17:39:13Z",
+          "thumbnail": "https://i.ytimg.com/vi/Tq1R-RWzgVQ/maxresdefault.jpg",
+          "durationSeconds": 519,
+          "duration": "8:39",
+          "views": 30943,
+          "likes": 598,
+          "comments": 65,
+          "viewsPerDay": 7554,
+          "score": 139.18,
           "topics": [
-            "3D modeling"
+            "Geometry Nodes"
           ],
-          "primaryTopic": "3D modeling",
-          "url": "https://www.youtube.com/watch?v=azPdwe2x-No"
+          "primaryTopic": "Geometry Nodes",
+          "url": "https://www.youtube.com/watch?v=Tq1R-RWzgVQ"
         },
         {
-          "videoId": "iECZ5Uj00oM",
-          "title": "This FREE Animation Tool Is INSANE (FULL TUTORIAL)",
-          "channelId": "UCe-FnksToal8wt4bOm7rPVw",
-          "channelTitle": "Gimble Productions",
-          "publishedAt": "2026-11-20T12:23:04Z",
-          "thumbnail": "https://i.ytimg.com/vi/iECZ5Uj00oM/maxresdefault.jpg",
-          "durationSeconds": 360,
-          "duration": "6:00",
-          "views": 386404,
-          "likes": 9938,
-          "comments": 397,
-          "viewsPerDay": 41467,
-          "score": 131.26,
+          "videoId": "XF-ouvnWlx8",
+          "title": "Is This The End of Paid Motion Capture Subscriptions?",
+          "channelId": "UCRW08KcTVjXEmBzBsVl7XjA",
+          "channelTitle": "Stefan 3D AI",
+          "publishedAt": "2026-11-30T12:30:03Z",
+          "thumbnail": "https://i.ytimg.com/vi/XF-ouvnWlx8/maxresdefault.jpg",
+          "durationSeconds": 935,
+          "duration": "15:35",
+          "views": 124487,
+          "likes": 2341,
+          "comments": 152,
+          "viewsPerDay": 19725,
+          "score": 139.06,
           "topics": [
             "Blender"
           ],
           "primaryTopic": "Blender",
-          "url": "https://www.youtube.com/watch?v=iECZ5Uj00oM"
-        },
-        {
-          "videoId": "XOjKOg4-Yr8",
-          "title": "ProCity: Blender's New City Generator!",
-          "channelId": "UCHx1jeKRMi_wDAwvvhaIDYA",
-          "channelTitle": "askNK",
-          "publishedAt": "2026-11-26T15:12:59Z",
-          "thumbnail": "https://i.ytimg.com/vi/XOjKOg4-Yr8/maxresdefault.jpg",
-          "durationSeconds": 739,
-          "duration": "12:19",
-          "views": 12230,
-          "likes": 184,
-          "comments": 4,
-          "viewsPerDay": 3821,
-          "score": 130.37,
-          "topics": [
-            "Geometry Nodes"
-          ],
-          "primaryTopic": "Geometry Nodes",
-          "url": "https://www.youtube.com/watch?v=XOjKOg4-Yr8"
-        },
-        {
-          "videoId": "QFca1ofxzsY",
-          "title": "The Power Of Making Grids in Blender",
-          "channelId": "UCuNhGhbemBkdflZ1FGJ0lUQ",
-          "channelTitle": "Ducky 3D",
-          "publishedAt": "2026-11-24T17:00:25Z",
-          "thumbnail": "https://i.ytimg.com/vi/QFca1ofxzsY/maxresdefault.jpg",
-          "durationSeconds": 1452,
-          "duration": "24:12",
-          "views": 24729,
-          "likes": 514,
-          "comments": 39,
-          "viewsPerDay": 4824,
-          "score": 128.06,
-          "topics": [
-            "Geometry Nodes"
-          ],
-          "primaryTopic": "Geometry Nodes",
-          "url": "https://www.youtube.com/watch?v=QFca1ofxzsY"
-        },
-        {
-          "videoId": "qgZsNSs5qX0",
-          "title": "I Pushed Claude Animations to the Max (Copy My Prompt)",
-          "channelId": "UC5g1kvyNO83VDWfb6sOVHeg",
-          "channelTitle": "Zane Hoyer",
-          "publishedAt": "2026-11-21T12:00:36Z",
-          "thumbnail": "https://i.ytimg.com/vi/qgZsNSs5qX0/maxresdefault.jpg",
-          "durationSeconds": 353,
-          "duration": "5:53",
-          "views": 147202,
-          "likes": 3150,
-          "comments": 256,
-          "viewsPerDay": 17663,
-          "score": 126.92,
-          "topics": [
-            "Motion design"
-          ],
-          "primaryTopic": "Motion design",
-          "url": "https://www.youtube.com/watch?v=qgZsNSs5qX0"
-        },
-        {
-          "videoId": "zKsWWpPuI8w",
-          "title": "Master Video Editing on Claude in 30 Minutes",
-          "channelId": "UCZknyXD-6tETm9aN8GQCi8g",
-          "channelTitle": "The Cutting Edge School",
-          "publishedAt": "2026-11-21T12:51:39Z",
-          "thumbnail": "https://i.ytimg.com/vi/zKsWWpPuI8w/maxresdefault.jpg",
-          "durationSeconds": 1867,
-          "duration": "31:07",
-          "views": 167369,
-          "likes": 1963,
-          "comments": 99,
-          "viewsPerDay": 20169,
-          "score": 124.67,
-          "topics": [
-            "Motion design"
-          ],
-          "primaryTopic": "Motion design",
-          "url": "https://www.youtube.com/watch?v=zKsWWpPuI8w"
+          "url": "https://www.youtube.com/watch?v=XF-ouvnWlx8"
         }
       ]
     },
@@ -759,245 +757,243 @@
       "description": "Editing, color, VFX, cameras and creator-focused filmmaking workflows.",
       "topics": [
         {
-          "label": "Video editing",
-          "score": 1350.23,
-          "videoCount": 15
-        },
-        {
           "label": "Motion graphics",
-          "score": 1283.13,
+          "score": 1544.35,
           "videoCount": 15
         },
         {
-          "label": "DaVinci Resolve",
-          "score": 934.95,
-          "videoCount": 13
-        },
-        {
-          "label": "Premiere Pro",
-          "score": 883.49,
-          "videoCount": 11
-        },
-        {
-          "label": "Color grading",
-          "score": 832.83,
-          "videoCount": 11
+          "label": "Video editing",
+          "score": 1233.98,
+          "videoCount": 14
         },
         {
           "label": "After Effects",
-          "score": 819.08,
-          "videoCount": 11
+          "score": 1016.25,
+          "videoCount": 12
+        },
+        {
+          "label": "Premiere Pro",
+          "score": 979.87,
+          "videoCount": 12
+        },
+        {
+          "label": "DaVinci Resolve",
+          "score": 728.01,
+          "videoCount": 10
+        },
+        {
+          "label": "Color grading",
+          "score": 511.01,
+          "videoCount": 8
         },
         {
           "label": "VFX",
-          "score": 145.56,
-          "videoCount": 2
+          "score": 127.61,
+          "videoCount": 1
         }
       ],
       "videos": [
         {
-          "videoId": "8ruTQvDE5Lw",
-          "title": "LIVE 🔴 Cinematic Color Grading Masterclass in Premiere Pro & Lightroom | RAW to Cinematic Look",
-          "channelId": "UClXCpoGhz7_Jj_A85CkOz-g",
-          "channelTitle": "SB Pictures",
-          "publishedAt": "2026-11-26T05:27:28Z",
-          "thumbnail": "https://i.ytimg.com/vi/8ruTQvDE5Lw/maxresdefault.jpg",
-          "durationSeconds": 3221,
-          "duration": "53:41",
-          "views": 12193,
-          "likes": 509,
-          "comments": 26,
-          "viewsPerDay": 3380,
-          "score": 139.37,
-          "topics": [
-            "Color grading"
-          ],
-          "primaryTopic": "Color grading",
-          "url": "https://www.youtube.com/watch?v=8ruTQvDE5Lw"
-        },
-        {
-          "videoId": "oqtXc0yI1S8",
-          "title": "72 Hours to Make a Luxury Ad: Claude + Higgsfield AI Workflow",
-          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
-          "channelTitle": "Higgsfield AI",
-          "publishedAt": "2026-11-21T14:54:53Z",
-          "thumbnail": "https://i.ytimg.com/vi/oqtXc0yI1S8/maxresdefault.jpg",
-          "durationSeconds": 1634,
-          "duration": "27:14",
-          "views": 151468,
-          "likes": 2343,
-          "comments": 61,
-          "viewsPerDay": 18443,
-          "score": 125.26,
-          "topics": [
-            "Video editing"
-          ],
-          "primaryTopic": "Video editing",
-          "url": "https://www.youtube.com/watch?v=oqtXc0yI1S8"
-        },
-        {
-          "videoId": "zKsWWpPuI8w",
-          "title": "Master Video Editing on Claude in 30 Minutes",
-          "channelId": "UCZknyXD-6tETm9aN8GQCi8g",
-          "channelTitle": "The Cutting Edge School",
-          "publishedAt": "2026-11-21T12:51:39Z",
-          "thumbnail": "https://i.ytimg.com/vi/zKsWWpPuI8w/maxresdefault.jpg",
-          "durationSeconds": 1867,
-          "duration": "31:07",
-          "views": 167369,
-          "likes": 1963,
-          "comments": 99,
-          "viewsPerDay": 20169,
-          "score": 124.67,
-          "topics": [
-            "Video editing"
-          ],
-          "primaryTopic": "Video editing",
-          "url": "https://www.youtube.com/watch?v=zKsWWpPuI8w"
-        },
-        {
-          "videoId": "WRghQOphrZQ",
-          "title": "How to use Planet Zoo 2 Paths! | Beginner & Advanced Tutorial",
-          "channelId": "UC5F_E-vz7HW-2K2pPz_eoeg",
-          "channelTitle": "ZSHplays",
-          "publishedAt": "2026-11-24T17:00:23Z",
-          "thumbnail": "https://i.ytimg.com/vi/WRghQOphrZQ/maxresdefault.jpg",
-          "durationSeconds": 1204,
-          "duration": "20:04",
-          "views": 17364,
-          "likes": 341,
+          "videoId": "qDisrbe3mho",
+          "title": "How to Make Animated Kids Stories with AI (Full Guide)",
+          "channelId": "UCKBj5HPTd64zoQmkGNseKUw",
+          "channelTitle": "Jack Vs. AI",
+          "publishedAt": "2026-12-05T14:00:09Z",
+          "thumbnail": "https://i.ytimg.com/vi/qDisrbe3mho/maxresdefault.jpg",
+          "durationSeconds": 1150,
+          "duration": "19:10",
+          "views": 37800,
+          "likes": 919,
           "comments": 41,
-          "viewsPerDay": 3388,
-          "score": 123.48,
+          "viewsPerDay": 30272,
+          "score": 174.64,
           "topics": [
-            "DaVinci Resolve"
+            "Premiere Pro"
           ],
-          "primaryTopic": "DaVinci Resolve",
-          "url": "https://www.youtube.com/watch?v=WRghQOphrZQ"
+          "primaryTopic": "Premiere Pro",
+          "url": "https://www.youtube.com/watch?v=qDisrbe3mho"
         },
         {
-          "videoId": "jc0Qh09Qrlo",
-          "title": "Claude + Blender Is The Best Way To Make AI Commercials",
-          "channelId": "UCtl41tYr_EToUfGLzGgIckQ",
-          "channelTitle": "Thomas Lundström",
-          "publishedAt": "2026-11-20T15:04:26Z",
-          "thumbnail": "https://i.ytimg.com/vi/jc0Qh09Qrlo/maxresdefault.jpg",
-          "durationSeconds": 1010,
-          "duration": "16:50",
-          "views": 205883,
-          "likes": 3774,
-          "comments": 254,
-          "viewsPerDay": 22363,
-          "score": 122.93,
+          "videoId": "7Y656bMpANs",
+          "title": "7 GitHub Repos That Make Claude INSANE at Motion Graphics & Animations",
+          "channelId": "UCuyTqd701wPfaLRJY2C_4_A",
+          "channelTitle": "RandomAI",
+          "publishedAt": "2026-12-02T11:17:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/7Y656bMpANs/maxresdefault.jpg",
+          "durationSeconds": 847,
+          "duration": "14:07",
+          "views": 244952,
+          "likes": 5542,
+          "comments": 113,
+          "viewsPerDay": 56162,
+          "score": 165.71,
           "topics": [
             "Motion graphics"
           ],
           "primaryTopic": "Motion graphics",
-          "url": "https://www.youtube.com/watch?v=jc0Qh09Qrlo"
+          "url": "https://www.youtube.com/watch?v=7Y656bMpANs"
         },
         {
-          "videoId": "RNwucCAbc-Q",
-          "title": "The Color Grading Technique Big Filmmakers don’t want you to know",
-          "channelId": "UChp9CTuvR1yfh_qLnvxm8cA",
-          "channelTitle": "Andrew",
-          "publishedAt": "2026-11-20T15:00:03Z",
-          "thumbnail": "https://i.ytimg.com/vi/RNwucCAbc-Q/maxresdefault.jpg",
-          "durationSeconds": 362,
-          "duration": "6:02",
-          "views": 134752,
-          "likes": 3052,
-          "comments": 78,
-          "viewsPerDay": 14632,
-          "score": 119.18,
+          "videoId": "aI3GJhX8rQs",
+          "title": "Claude Fable 5.2 Makes Insane Motion Graphics! (Full Workflow)",
+          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
+          "channelTitle": "Higgsfield AI",
+          "publishedAt": "2026-11-30T16:35:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/aI3GJhX8rQs/maxresdefault.jpg",
+          "durationSeconds": 736,
+          "duration": "12:16",
+          "views": 177530,
+          "likes": 2709,
+          "comments": 58,
+          "viewsPerDay": 28908,
+          "score": 142.99,
           "topics": [
-            "Color grading"
+            "Motion graphics"
           ],
-          "primaryTopic": "Color grading",
-          "url": "https://www.youtube.com/watch?v=RNwucCAbc-Q"
+          "primaryTopic": "Motion graphics",
+          "url": "https://www.youtube.com/watch?v=aI3GJhX8rQs"
         },
         {
-          "videoId": "ufboGVIof_k",
-          "title": "The Ultimate Claude Ai Editing Tutorial 2026",
-          "channelId": "UCc7hgq1vN3OT3QyoBRWZ9XQ",
-          "channelTitle": "Tech Plus AI",
-          "publishedAt": "2026-11-20T10:00:16Z",
-          "thumbnail": "https://i.ytimg.com/vi/ufboGVIof_k/maxresdefault.jpg",
-          "durationSeconds": 1319,
-          "duration": "21:59",
-          "views": 161890,
-          "likes": 3101,
-          "comments": 114,
-          "viewsPerDay": 17190,
-          "score": 118.67,
+          "videoId": "Pv8mdNST8zM",
+          "title": "ChatGPT Can Now Create AI Videos with CapCut",
+          "channelId": "UCSnhAS-Tcjw45OgpOtS5sUw",
+          "channelTitle": "Shark Numbers",
+          "publishedAt": "2026-11-28T07:48:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/Pv8mdNST8zM/maxresdefault.jpg",
+          "durationSeconds": 900,
+          "duration": "15:00",
+          "views": 513574,
+          "likes": 14114,
+          "comments": 396,
+          "viewsPerDay": 60371,
+          "score": 141.36,
           "topics": [
             "Video editing"
           ],
           "primaryTopic": "Video editing",
-          "url": "https://www.youtube.com/watch?v=ufboGVIof_k"
+          "url": "https://www.youtube.com/watch?v=Pv8mdNST8zM"
         },
         {
-          "videoId": "2f7qW3ICqIY",
-          "title": "CLAUDE AI VIDEO EDITING 🔥 Complete Setup and Guide 🚀  How to Edit Videos with Claude #claude",
-          "channelId": "UCqtMrF1ZSr5sPX1vgoPIefw",
-          "channelTitle": "Raj Photo Editing and Much More",
-          "publishedAt": "2026-11-16T13:59:18Z",
-          "thumbnail": "https://i.ytimg.com/vi/2f7qW3ICqIY/maxresdefault.jpg",
-          "durationSeconds": 830,
-          "duration": "13:50",
-          "views": 683822,
-          "likes": 9257,
-          "comments": 311,
-          "viewsPerDay": 51603,
-          "score": 111.62,
+          "videoId": "XdKJxgvN-yI",
+          "title": "Learn Claude Video Editing in 20 Minutes (Beginner to Pro)",
+          "channelId": "UClXAalunTPaX1YV185DWUeg",
+          "channelTitle": "Vaibhav Sisinty",
+          "publishedAt": "2026-11-29T15:26:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/XdKJxgvN-yI/maxresdefault.jpg",
+          "durationSeconds": 1243,
+          "duration": "20:43",
+          "views": 166602,
+          "likes": 2145,
+          "comments": 101,
+          "viewsPerDay": 23175,
+          "score": 133.31,
           "topics": [
-            "Premiere Pro",
+            "Video editing"
+          ],
+          "primaryTopic": "Video editing",
+          "url": "https://www.youtube.com/watch?v=XdKJxgvN-yI"
+        },
+        {
+          "videoId": "olw4phYFtKY",
+          "title": "How to Make Studio-Quality Anime with AI (Full Guide)",
+          "channelId": "UCKBj5HPTd64zoQmkGNseKUw",
+          "channelTitle": "Jack Vs. AI",
+          "publishedAt": "2026-11-30T17:20:54Z",
+          "thumbnail": "https://i.ytimg.com/vi/olw4phYFtKY/maxresdefault.jpg",
+          "durationSeconds": 1134,
+          "duration": "18:54",
+          "views": 47729,
+          "likes": 858,
+          "comments": 32,
+          "viewsPerDay": 7813,
+          "score": 127.61,
+          "topics": [
+            "VFX"
+          ],
+          "primaryTopic": "VFX",
+          "url": "https://www.youtube.com/watch?v=olw4phYFtKY"
+        },
+        {
+          "videoId": "GrFez9F0TF4",
+          "title": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)",
+          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
+          "channelTitle": "Higgsfield AI",
+          "publishedAt": "2026-11-27T09:55:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/GrFez9F0TF4/maxresdefault.jpg",
+          "durationSeconds": 650,
+          "duration": "10:50",
+          "views": 272483,
+          "likes": 4032,
+          "comments": 63,
+          "viewsPerDay": 28931,
+          "score": 127.61,
+          "topics": [
             "Video editing",
             "Motion graphics"
           ],
-          "primaryTopic": "Premiere Pro",
-          "url": "https://www.youtube.com/watch?v=2f7qW3ICqIY"
+          "primaryTopic": "Video editing",
+          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4"
         },
         {
-          "videoId": "PXW6J_Ifh0I",
-          "title": "I Tested EVERY MOBILE EDITING APP So You Don't Have To Waste Time To Find THE BEST ONE....",
-          "channelId": "UCrzy8MF454CMQlb04ZvFnmw",
-          "channelTitle": "Aditya editzz AM",
-          "publishedAt": "2026-11-18T15:00:30Z",
-          "thumbnail": "https://i.ytimg.com/vi/PXW6J_Ifh0I/maxresdefault.jpg",
-          "durationSeconds": 783,
-          "duration": "13:03",
-          "views": 109421,
-          "likes": 2793,
-          "comments": 439,
-          "viewsPerDay": 9762,
-          "score": 105.91,
+          "videoId": "gZt2rBeQn04",
+          "title": "Learn AI Editing in Premiere & After Effects in 15 Minutes",
+          "channelId": "UCaZgwr4GgVOPW8q7MGe5oFg",
+          "channelTitle": "Aasil Khan",
+          "publishedAt": "2026-11-29T13:29:53Z",
+          "thumbnail": "https://i.ytimg.com/vi/gZt2rBeQn04/maxresdefault.jpg",
+          "durationSeconds": 896,
+          "duration": "14:56",
+          "views": 56909,
+          "likes": 1092,
+          "comments": 61,
+          "viewsPerDay": 7828,
+          "score": 127.02,
+          "topics": [
+            "Premiere Pro",
+            "After Effects"
+          ],
+          "primaryTopic": "Premiere Pro",
+          "url": "https://www.youtube.com/watch?v=gZt2rBeQn04"
+        },
+        {
+          "videoId": "Er-RsfwTY1U",
+          "title": "I Built One Free After Effects Script That Does 71 Things",
+          "channelId": "UCy6HtPOm8Hc5zLqE1UAYa8A",
+          "channelTitle": "ukramedia",
+          "publishedAt": "2026-11-30T17:41:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/Er-RsfwTY1U/maxresdefault.jpg",
+          "durationSeconds": 194,
+          "duration": "3:14",
+          "views": 14402,
+          "likes": 458,
+          "comments": 88,
+          "viewsPerDay": 2363,
+          "score": 121.47,
           "topics": [
             "After Effects"
           ],
           "primaryTopic": "After Effects",
-          "url": "https://www.youtube.com/watch?v=PXW6J_Ifh0I"
+          "url": "https://www.youtube.com/watch?v=Er-RsfwTY1U"
         },
         {
-          "videoId": "_X7KQVwsn9U",
-          "title": "How to Make Studio-Quality AI Animation (Full Guide)",
-          "channelId": "UCKBj5HPTd64zoQmkGNseKUw",
-          "channelTitle": "Jack Vs. AI",
-          "publishedAt": "2026-11-15T14:30:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/_X7KQVwsn9U/maxresdefault.jpg",
-          "durationSeconds": 1113,
-          "duration": "18:33",
-          "views": 553958,
-          "likes": 5766,
-          "comments": 213,
-          "viewsPerDay": 38929,
-          "score": 101.2,
+          "videoId": "6JkQlMufzGE",
+          "title": "Claude Design 2.0 is Unbelievably Good (Master it in 17 min)",
+          "channelId": "UC3KK7ENB_ierAXvrxVNnbZQ",
+          "channelTitle": "Ben AI",
+          "publishedAt": "2026-11-27T20:11:16Z",
+          "thumbnail": "https://i.ytimg.com/vi/6JkQlMufzGE/maxresdefault.jpg",
+          "durationSeconds": 1069,
+          "duration": "17:49",
+          "views": 161433,
+          "likes": 2537,
+          "comments": 47,
+          "viewsPerDay": 17955,
+          "score": 120.35,
           "topics": [
-            "Premiere Pro",
-            "Video editing",
             "Motion graphics"
           ],
-          "primaryTopic": "Premiere Pro",
-          "url": "https://www.youtube.com/watch?v=_X7KQVwsn9U"
+          "primaryTopic": "Motion graphics",
+          "url": "https://www.youtube.com/watch?v=6JkQlMufzGE"
         }
       ]
     },
@@ -1008,250 +1004,246 @@
       "topics": [
         {
           "label": "Free VSTs",
-          "score": 1232.06,
-          "videoCount": 14
+          "score": 1105.4,
+          "videoCount": 13
         },
         {
           "label": "Logic Pro",
-          "score": 1146.49,
+          "score": 1015.89,
           "videoCount": 13
-        },
-        {
-          "label": "FL Studio",
-          "score": 1127.37,
-          "videoCount": 12
-        },
-        {
-          "label": "Ableton Live",
-          "score": 1018.18,
-          "videoCount": 12
         },
         {
           "label": "Mixing",
-          "score": 909.23,
-          "videoCount": 13
+          "score": 941.29,
+          "videoCount": 10
         },
         {
-          "label": "Vocal production",
-          "score": 649.81,
-          "videoCount": 7
-        },
-        {
-          "label": "Pro Tools",
-          "score": 576.62,
+          "label": "FL Studio",
+          "score": 715.19,
           "videoCount": 9
         },
         {
+          "label": "Pro Tools",
+          "score": 607.16,
+          "videoCount": 7
+        },
+        {
+          "label": "Ableton Live",
+          "score": 590.61,
+          "videoCount": 7
+        },
+        {
           "label": "AI music tools",
-          "score": 521.04,
-          "videoCount": 6
+          "score": 294.77,
+          "videoCount": 4
+        },
+        {
+          "label": "Vocal production",
+          "score": 178.22,
+          "videoCount": 2
         }
       ],
       "videos": [
         {
-          "videoId": "YpxMZ4baky8",
-          "title": "The BEST NEW VSTs & Websites For Producers in 2026 *UPDATED* | FL Studio, Ableton Live, Logic Pro X",
-          "channelId": "UC7WbVbMJipNOSgW1Je-c9ZA",
-          "channelTitle": "TRIFREEZE",
-          "publishedAt": "2026-11-27T09:46:21Z",
-          "thumbnail": "https://i.ytimg.com/vi/YpxMZ4baky8/maxresdefault.jpg",
-          "durationSeconds": 1449,
-          "duration": "24:09",
-          "views": 16763,
-          "likes": 412,
-          "comments": 21,
-          "viewsPerDay": 6906,
-          "score": 164.94,
+          "videoId": "hNnHDcpkAkE",
+          "title": "This Tool Is INSANE For My Workflow!",
+          "channelId": "UCBO9acnsfbzEL_7am5N2z8Q",
+          "channelTitle": "Servida Music",
+          "publishedAt": "2026-12-02T21:00:11Z",
+          "thumbnail": "https://i.ytimg.com/vi/hNnHDcpkAkE/maxresdefault.jpg",
+          "durationSeconds": 596,
+          "duration": "9:56",
+          "views": 43346,
+          "likes": 1086,
+          "comments": 92,
+          "viewsPerDay": 10954,
+          "score": 147.47,
           "topics": [
-            "Ableton Live",
-            "FL Studio",
-            "Logic Pro",
-            "Free VSTs"
+            "Mixing"
           ],
-          "primaryTopic": "Ableton Live",
-          "url": "https://www.youtube.com/watch?v=YpxMZ4baky8"
+          "primaryTopic": "Mixing",
+          "url": "https://www.youtube.com/watch?v=hNnHDcpkAkE"
         },
         {
-          "videoId": "WK7LuVDf8d4",
-          "title": "House Music Production: DJ Steaw \"Emerald Coast\" Breakdown & Skill Session",
-          "channelId": "UCMGomvcg8meJhusCqi_cIYw",
-          "channelTitle": "Olean's House",
-          "publishedAt": "2026-11-26T15:30:16Z",
-          "thumbnail": "https://i.ytimg.com/vi/WK7LuVDf8d4/maxresdefault.jpg",
-          "durationSeconds": 1359,
-          "duration": "22:39",
-          "views": 8451,
-          "likes": 271,
-          "comments": 41,
-          "viewsPerDay": 2651,
-          "score": 136.03,
+          "videoId": "g_QhTjuL1SQ",
+          "title": "4 Things the MPC Sample Taught Me About Making Beats",
+          "channelId": "UC_g0XgfwbHXztIs9TM1z7pw",
+          "channelTitle": "MALO BEATS",
+          "publishedAt": "2026-12-03T17:16:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/g_QhTjuL1SQ/maxresdefault.jpg",
+          "durationSeconds": 1225,
+          "duration": "20:25",
+          "views": 10230,
+          "likes": 291,
+          "comments": 127,
+          "viewsPerDay": 3287,
+          "score": 143.57,
           "topics": [
-            "Ableton Live"
+            "Mixing"
           ],
-          "primaryTopic": "Ableton Live",
-          "url": "https://www.youtube.com/watch?v=WK7LuVDf8d4"
+          "primaryTopic": "Mixing",
+          "url": "https://www.youtube.com/watch?v=g_QhTjuL1SQ"
         },
         {
-          "videoId": "VkLVt3X9ks0",
-          "title": "DON'T get scammed by Black Friday plugin sales",
-          "channelId": "UC2vitamJHo7kSiiuA598u-g",
-          "channelTitle": "EDM Tips",
-          "publishedAt": "2026-11-27T15:31:55Z",
-          "thumbnail": "https://i.ytimg.com/vi/VkLVt3X9ks0/maxresdefault.jpg",
-          "durationSeconds": 687,
-          "duration": "11:27",
-          "views": 7214,
-          "likes": 122,
-          "comments": 21,
-          "viewsPerDay": 3298,
-          "score": 135.22,
+          "videoId": "yTAtQwhH-As",
+          "title": "Djay Pro 6 Review: How to actually USE the new features (Plus a SPOTIFY exclusive!)",
+          "channelId": "UCcGypazPypWJ2K5ig_c7LyQ",
+          "channelTitle": "Digital DJ Tips",
+          "publishedAt": "2026-12-01T15:01:51Z",
+          "thumbnail": "https://i.ytimg.com/vi/yTAtQwhH-As/maxresdefault.jpg",
+          "durationSeconds": 1138,
+          "duration": "18:58",
+          "views": 73306,
+          "likes": 1199,
+          "comments": 416,
+          "viewsPerDay": 14081,
+          "score": 143.46,
           "topics": [
-            "FL Studio"
+            "Pro Tools"
           ],
-          "primaryTopic": "FL Studio",
-          "url": "https://www.youtube.com/watch?v=VkLVt3X9ks0"
+          "primaryTopic": "Pro Tools",
+          "url": "https://www.youtube.com/watch?v=yTAtQwhH-As"
         },
         {
-          "videoId": "CZEgn5pKIjo",
-          "title": "Open Source vs. The Music Industry Giants",
-          "channelId": "UCRNU6E3OnmVNW1cR6Up9hdQ",
-          "channelTitle": "Ave Mcree",
-          "publishedAt": "2026-11-25T01:38:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/CZEgn5pKIjo/maxresdefault.jpg",
-          "durationSeconds": 667,
-          "duration": "11:07",
-          "views": 30708,
-          "likes": 503,
-          "comments": 145,
-          "viewsPerDay": 6443,
-          "score": 134.51,
-          "topics": [
-            "FL Studio"
-          ],
-          "primaryTopic": "FL Studio",
-          "url": "https://www.youtube.com/watch?v=CZEgn5pKIjo"
-        },
-        {
-          "videoId": "rUEYjniDxHs",
-          "title": "【完全解説】2026年最新！Ozone 12・Neutron 5・Nectar 5のブラックフライデーがキタァァァ！！【iZotope】",
-          "channelId": "UCbHWA4a3lQ3KM1_TGHrCFSw",
-          "channelTitle": "しーたけびーつ DTM Channel",
-          "publishedAt": "2026-11-26T10:45:25Z",
-          "thumbnail": "https://i.ytimg.com/vi/rUEYjniDxHs/maxresdefault.jpg",
-          "durationSeconds": 2056,
-          "duration": "34:16",
-          "views": 15926,
-          "likes": 134,
-          "comments": 2,
-          "viewsPerDay": 4703,
-          "score": 129.65,
+          "videoId": "AeQcxQkf1AQ",
+          "title": "सबसे बेस्ट AI म्यूजिक अपडेट 🔥| Suno AI का मास्टर टूल MCP",
+          "channelId": "UC6pWQb0EVwj6nYg7c3NZhDg",
+          "channelTitle": "BeatPro Music Production",
+          "publishedAt": "2026-12-05T15:30:34Z",
+          "thumbnail": "https://i.ytimg.com/vi/AeQcxQkf1AQ/maxresdefault.jpg",
+          "durationSeconds": 817,
+          "duration": "13:37",
+          "views": 4990,
+          "likes": 76,
+          "comments": 15,
+          "viewsPerDay": 4208,
+          "score": 141.49,
           "topics": [
             "Logic Pro"
           ],
           "primaryTopic": "Logic Pro",
-          "url": "https://www.youtube.com/watch?v=rUEYjniDxHs"
+          "url": "https://www.youtube.com/watch?v=AeQcxQkf1AQ"
         },
         {
-          "videoId": "-4owHvWH4dA",
-          "title": "The New Akai MPC 3.11 Update is INSANE!",
-          "channelId": "UCW0HIpJ_PHh8MOiqi4k9nHQ",
-          "channelTitle": "SampleKings",
-          "publishedAt": "2026-11-26T15:39:22Z",
-          "thumbnail": "https://i.ytimg.com/vi/-4owHvWH4dA/maxresdefault.jpg",
-          "durationSeconds": 497,
-          "duration": "8:17",
-          "views": 10999,
-          "likes": 0,
-          "comments": 15,
-          "viewsPerDay": 3457,
-          "score": 128.48,
-          "topics": [
-            "Ableton Live",
-            "Logic Pro"
-          ],
-          "primaryTopic": "Ableton Live",
-          "url": "https://www.youtube.com/watch?v=-4owHvWH4dA"
-        },
-        {
-          "videoId": "NpyFZBILMqI",
-          "title": "This FREE Plugin BROKE The Internet (Here's Why...)",
-          "channelId": "UC-j7qvU6y7g9JMzFgEds80g",
-          "channelTitle": "Synth Palace",
-          "publishedAt": "2026-11-23T20:36:10Z",
-          "thumbnail": "https://i.ytimg.com/vi/NpyFZBILMqI/maxresdefault.jpg",
-          "durationSeconds": 3194,
-          "duration": "53:14",
-          "views": 27546,
-          "likes": 563,
-          "comments": 68,
-          "viewsPerDay": 4609,
-          "score": 123.74,
-          "topics": [
-            "Free VSTs"
-          ],
-          "primaryTopic": "Free VSTs",
-          "url": "https://www.youtube.com/watch?v=NpyFZBILMqI"
-        },
-        {
-          "videoId": "kinxiojlUy0",
-          "title": "The Best HARDSTYLE PLUGINS Ever Released?",
-          "channelId": "UCzaKinKChG54Kh7-bcCY_Aw",
-          "channelTitle": "On Point Samples",
-          "publishedAt": "2026-11-24T20:42:19Z",
-          "thumbnail": "https://i.ytimg.com/vi/kinxiojlUy0/maxresdefault.jpg",
-          "durationSeconds": 800,
-          "duration": "13:20",
-          "views": 8502,
-          "likes": 226,
-          "comments": 45,
-          "viewsPerDay": 1710,
-          "score": 119.98,
+          "videoId": "SMIz7sitgyI",
+          "title": "Ya salió el NUEVO FL STUDIO 2026.2",
+          "channelId": "UC3yTbQJCyIx1hJRS5pK_c0A",
+          "channelTitle": "Olbaid Music",
+          "publishedAt": "2026-12-02T23:30:10Z",
+          "thumbnail": "https://i.ytimg.com/vi/SMIz7sitgyI/maxresdefault.jpg",
+          "durationSeconds": 792,
+          "duration": "13:12",
+          "views": 13310,
+          "likes": 388,
+          "comments": 86,
+          "viewsPerDay": 3455,
+          "score": 136.89,
           "topics": [
             "FL Studio"
           ],
           "primaryTopic": "FL Studio",
-          "url": "https://www.youtube.com/watch?v=kinxiojlUy0"
+          "url": "https://www.youtube.com/watch?v=SMIz7sitgyI"
         },
         {
-          "videoId": "Ie1xDb3ends",
-          "title": "3 FREE plugins + some ridiculous Black Friday deals!",
-          "channelId": "UCslkzipZGnT89T2va9UJURg",
-          "channelTitle": "DixonBeats",
-          "publishedAt": "2026-11-24T18:05:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/Ie1xDb3ends/maxresdefault.jpg",
-          "durationSeconds": 762,
-          "duration": "12:42",
-          "views": 7635,
-          "likes": 177,
-          "comments": 44,
-          "viewsPerDay": 1503,
-          "score": 116.79,
+          "videoId": "K2vWdtbUkTA",
+          "title": "How I Use the MPC Sample Now | SAMPQOL",
+          "channelId": "UCd7GFXmUugXpHpHcoSflC0A",
+          "channelTitle": "OnDeck",
+          "publishedAt": "2026-12-04T16:00:08Z",
+          "thumbnail": "https://i.ytimg.com/vi/K2vWdtbUkTA/maxresdefault.jpg",
+          "durationSeconds": 924,
+          "duration": "15:24",
+          "views": 3954,
+          "likes": 104,
+          "comments": 34,
+          "viewsPerDay": 1826,
+          "score": 135.44,
+          "topics": [
+            "Mixing"
+          ],
+          "primaryTopic": "Mixing",
+          "url": "https://www.youtube.com/watch?v=K2vWdtbUkTA"
+        },
+        {
+          "videoId": "SDrnjL0grTI",
+          "title": "Did AI Really Kill Music Production Tutorials? (Splice DAW Reality Check)",
+          "channelId": "UCHzcS9Hm5dieyRWDMY-earw",
+          "channelTitle": "Busy Works Beats",
+          "publishedAt": "2026-12-04T21:38:19Z",
+          "thumbnail": "https://i.ytimg.com/vi/SDrnjL0grTI/maxresdefault.jpg",
+          "durationSeconds": 3165,
+          "duration": "52:45",
+          "views": 2886,
+          "likes": 33,
+          "comments": 7,
+          "viewsPerDay": 1495,
+          "score": 121.25,
+          "topics": [
+            "AI music tools"
+          ],
+          "primaryTopic": "AI music tools",
+          "url": "https://www.youtube.com/watch?v=SDrnjL0grTI"
+        },
+        {
+          "videoId": "IIfKn_ilKSc",
+          "title": "FL Studio 2026.2: New Plugins, New Sounds & Auto-Tune Test",
+          "channelId": "UCWolx0ZEj8puP2S7-a83qQw",
+          "channelTitle": "Arijit Saha",
+          "publishedAt": "2026-12-03T13:30:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/IIfKn_ilKSc/maxresdefault.jpg",
+          "durationSeconds": 590,
+          "duration": "9:50",
+          "views": 4531,
+          "likes": 55,
+          "comments": 9,
+          "viewsPerDay": 1386,
+          "score": 120.19,
+          "topics": [
+            "FL Studio",
+            "Logic Pro"
+          ],
+          "primaryTopic": "FL Studio",
+          "url": "https://www.youtube.com/watch?v=IIfKn_ilKSc"
+        },
+        {
+          "videoId": "10Kb5vjefM8",
+          "title": "128 FREE Instruments in ONE Plugin?!",
+          "channelId": "UC6-Lt1-wWwVQ9wsNCDnqPdA",
+          "channelTitle": "Leo Brennauer",
+          "publishedAt": "2026-11-30T18:34:08Z",
+          "thumbnail": "https://i.ytimg.com/vi/10Kb5vjefM8/maxresdefault.jpg",
+          "durationSeconds": 211,
+          "duration": "3:31",
+          "views": 15921,
+          "likes": 444,
+          "comments": 36,
+          "viewsPerDay": 2628,
+          "score": 118.7,
           "topics": [
             "Free VSTs"
           ],
           "primaryTopic": "Free VSTs",
-          "url": "https://www.youtube.com/watch?v=Ie1xDb3ends"
+          "url": "https://www.youtube.com/watch?v=10Kb5vjefM8"
         },
         {
-          "videoId": "4CO6pLrU5Ic",
-          "title": "5 Ace Studio  Features I Actually Use ",
-          "channelId": "UCB80M2cTU0fAOdDeLmdnuzw",
-          "channelTitle": "Danny Nagy Music | Nashville, Music & Video ",
-          "publishedAt": "2026-11-27T16:00:13Z",
-          "thumbnail": "https://i.ytimg.com/vi/4CO6pLrU5Ic/maxresdefault.jpg",
-          "durationSeconds": 1570,
-          "duration": "26:10",
-          "views": 1167,
-          "likes": 24,
-          "comments": 6,
-          "viewsPerDay": 538,
-          "score": 116.03,
+          "videoId": "KhsFoRdzJeo",
+          "title": "These Plugins Are The Best!",
+          "channelId": "UCFgUBKoy5trmcyVh1e_AS8Q",
+          "channelTitle": "White Sea Studio",
+          "publishedAt": "2026-11-27T13:05:07Z",
+          "thumbnail": "https://i.ytimg.com/vi/KhsFoRdzJeo/maxresdefault.jpg",
+          "durationSeconds": 979,
+          "duration": "16:19",
+          "views": 93376,
+          "likes": 1664,
+          "comments": 280,
+          "viewsPerDay": 10055,
+          "score": 114.58,
           "topics": [
-            "Vocal production",
-            "AI music tools"
+            "Free VSTs"
           ],
-          "primaryTopic": "Vocal production",
-          "url": "https://www.youtube.com/watch?v=4CO6pLrU5Ic"
+          "primaryTopic": "Free VSTs",
+          "url": "https://www.youtube.com/watch?v=KhsFoRdzJeo"
         }
       ]
     },
@@ -1262,246 +1254,245 @@
       "topics": [
         {
           "label": "Claude Code",
-          "score": 1385.85,
+          "score": 1252.43,
           "videoCount": 14
         },
         {
           "label": "Cursor",
-          "score": 946.49,
-          "videoCount": 12
+          "score": 1022.14,
+          "videoCount": 13
         },
         {
           "label": "Automation",
-          "score": 763.28,
-          "videoCount": 8
+          "score": 474.74,
+          "videoCount": 5
         },
         {
           "label": "Codex",
-          "score": 648.13,
-          "videoCount": 9
-        },
-        {
-          "label": "Web design coding",
-          "score": 423.5,
+          "score": 440.78,
           "videoCount": 6
         },
         {
+          "label": "Web design coding",
+          "score": 271.6,
+          "videoCount": 4
+        },
+        {
           "label": "JavaScript",
-          "score": 214.25,
-          "videoCount": 3
+          "score": 193.66,
+          "videoCount": 2
         },
         {
           "label": "VS Code",
-          "score": 100.47,
-          "videoCount": 1
+          "score": 158.29,
+          "videoCount": 2
         },
         {
           "label": "React",
-          "score": 52.21,
-          "videoCount": 1
+          "score": 131.86,
+          "videoCount": 2
         }
       ],
       "videos": [
         {
-          "videoId": "h4tHDFCPmQE",
-          "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
-          "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
-          "channelTitle": "IBM Technology",
-          "publishedAt": "2026-11-23T12:00:09Z",
-          "thumbnail": "https://i.ytimg.com/vi/h4tHDFCPmQE/maxresdefault.jpg",
-          "durationSeconds": 517,
-          "duration": "8:37",
-          "views": 780021,
-          "likes": 7394,
-          "comments": 645,
-          "viewsPerDay": 123141,
-          "score": 158.55,
+          "videoId": "q_xzWupunSY",
+          "title": "How a Faceless Channel Makes $120/Day (Built in 2 Hours with AI)",
+          "channelId": "UCldnLLYMXEISsAtGEV7UPzQ",
+          "channelTitle": "Sanji Nai-Chien",
+          "publishedAt": "2026-11-30T11:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/q_xzWupunSY/maxresdefault.jpg",
+          "durationSeconds": 920,
+          "duration": "15:20",
+          "views": 135954,
+          "likes": 2582,
+          "comments": 113,
+          "viewsPerDay": 21331,
+          "score": 139.47,
           "topics": [
-            "Claude Code"
+            "Automation"
           ],
-          "primaryTopic": "Claude Code",
-          "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE"
+          "primaryTopic": "Automation",
+          "url": "https://www.youtube.com/watch?v=q_xzWupunSY"
         },
         {
-          "videoId": "366n1_4WQ9s",
-          "title": "T3 Code Review: Best Multi-Agent Workspace? (Claude Code, Codex & Gemini)",
-          "channelId": "UCpmdoHc-DUViBSQve7m3Ycw",
-          "channelTitle": "lustoykov",
-          "publishedAt": "2026-11-27T14:44:22Z",
-          "thumbnail": "https://i.ytimg.com/vi/366n1_4WQ9s/maxresdefault.jpg",
-          "durationSeconds": 1351,
-          "duration": "22:31",
-          "views": 13250,
-          "likes": 155,
-          "comments": 52,
-          "viewsPerDay": 5968,
-          "score": 142.67,
-          "topics": [
-            "Codex"
-          ],
-          "primaryTopic": "Codex",
-          "url": "https://www.youtube.com/watch?v=366n1_4WQ9s"
-        },
-        {
-          "videoId": "mU8WKII1gpk",
-          "title": "How to Actually Code with AI (ft. Matt Pocock)",
-          "channelId": "UC9x0AN7BWHpCDHSm9NiJFJQ",
-          "channelTitle": "NetworkChuck",
-          "publishedAt": "2026-11-20T17:25:28Z",
-          "thumbnail": "https://i.ytimg.com/vi/mU8WKII1gpk/maxresdefault.jpg",
-          "durationSeconds": 7356,
-          "duration": "2:02:36",
-          "views": 712139,
-          "likes": 8938,
-          "comments": 596,
-          "viewsPerDay": 78184,
-          "score": 135.37,
-          "topics": [
-            "Claude Code"
-          ],
-          "primaryTopic": "Claude Code",
-          "url": "https://www.youtube.com/watch?v=mU8WKII1gpk"
-        },
-        {
-          "videoId": "M_1IGXSQX_g",
-          "title": "Make Viral Stickman Shorts using FREE TOOLS (NO CLAUDE CODE) like Ricks Clips",
-          "channelId": "UCKMDqnJbYx6yv0N-dRvRAgQ",
-          "channelTitle": "Caffeinated Blogger",
-          "publishedAt": "2026-11-18T12:05:44Z",
-          "thumbnail": "https://i.ytimg.com/vi/M_1IGXSQX_g/maxresdefault.jpg",
-          "durationSeconds": 693,
-          "duration": "11:33",
-          "views": 345988,
-          "likes": 8670,
-          "comments": 3572,
-          "viewsPerDay": 30536,
-          "score": 119.87,
-          "topics": [
-            "Claude Code"
-          ],
-          "primaryTopic": "Claude Code",
-          "url": "https://www.youtube.com/watch?v=M_1IGXSQX_g"
-        },
-        {
-          "videoId": "dSBMdZtIsnk",
-          "title": "How to Build a Professional Website with Claude Code (in Minutes)",
-          "channelId": "UCuwpzP90g1LuGk6JUNms_AQ",
-          "channelTitle": "Metics Media",
-          "publishedAt": "2026-11-20T09:10:11Z",
-          "thumbnail": "https://i.ytimg.com/vi/dSBMdZtIsnk/maxresdefault.jpg",
-          "durationSeconds": 1757,
-          "duration": "29:17",
-          "views": 101522,
-          "likes": 1376,
-          "comments": 58,
-          "viewsPerDay": 10740,
-          "score": 111.47,
+          "videoId": "jdpHIp1M5vs",
+          "title": "Base44 vs AI Coding Tools: What's Actually Different",
+          "channelId": "UC4JX40jDee_tINbkjycV4Sg",
+          "channelTitle": "Tech With Tim",
+          "publishedAt": "2026-12-03T14:20:45Z",
+          "thumbnail": "https://i.ytimg.com/vi/jdpHIp1M5vs/maxresdefault.jpg",
+          "durationSeconds": 982,
+          "duration": "16:22",
+          "views": 18046,
+          "likes": 71,
+          "comments": 7,
+          "viewsPerDay": 5579,
+          "score": 131.12,
           "topics": [
             "Cursor"
           ],
           "primaryTopic": "Cursor",
-          "url": "https://www.youtube.com/watch?v=dSBMdZtIsnk"
+          "url": "https://www.youtube.com/watch?v=jdpHIp1M5vs"
         },
         {
-          "videoId": "6fbO6X0K-Ug",
-          "title": "How to Create Stickman Animation with AI 100% FREE | NO CODE",
-          "channelId": "UCFM1cy1pkCbdp1hAZMb-HvA",
-          "channelTitle": "Mark Ai Guy",
-          "publishedAt": "2026-11-18T03:00:11Z",
-          "thumbnail": "https://i.ytimg.com/vi/6fbO6X0K-Ug/maxresdefault.jpg",
-          "durationSeconds": 1290,
-          "duration": "21:30",
-          "views": 117354,
-          "likes": 2360,
-          "comments": 1729,
-          "viewsPerDay": 10022,
-          "score": 107.61,
+          "videoId": "j_Jod7Xs-YU",
+          "title": "Complete Full Stack Web Development Preparation : MERN Stack + AI + 6 Major Projects | New Delta X",
+          "channelId": "UCBwmMxybNva6P_5VmxjzwqA",
+          "channelTitle": "Apna College",
+          "publishedAt": "2026-11-27T16:22:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/j_Jod7Xs-YU/maxresdefault.jpg",
+          "durationSeconds": 1045,
+          "duration": "17:25",
+          "views": 251118,
+          "likes": 2558,
+          "comments": 327,
+          "viewsPerDay": 27444,
+          "score": 122.99,
           "topics": [
-            "Automation"
+            "JavaScript"
           ],
-          "primaryTopic": "Automation",
-          "url": "https://www.youtube.com/watch?v=6fbO6X0K-Ug"
+          "primaryTopic": "JavaScript",
+          "url": "https://www.youtube.com/watch?v=j_Jod7Xs-YU"
         },
         {
-          "videoId": "2f7qW3ICqIY",
-          "title": "CLAUDE AI VIDEO EDITING 🔥 Complete Setup and Guide 🚀  How to Edit Videos with Claude #claude",
-          "channelId": "UCqtMrF1ZSr5sPX1vgoPIefw",
-          "channelTitle": "Raj Photo Editing and Much More",
-          "publishedAt": "2026-11-16T13:59:18Z",
-          "thumbnail": "https://i.ytimg.com/vi/2f7qW3ICqIY/maxresdefault.jpg",
-          "durationSeconds": 830,
-          "duration": "13:50",
-          "views": 683822,
-          "likes": 9257,
-          "comments": 311,
-          "viewsPerDay": 51603,
-          "score": 107.48,
+          "videoId": "GrFez9F0TF4",
+          "title": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)",
+          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
+          "channelTitle": "Higgsfield AI",
+          "publishedAt": "2026-11-27T09:55:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/GrFez9F0TF4/maxresdefault.jpg",
+          "durationSeconds": 650,
+          "duration": "10:50",
+          "views": 272483,
+          "likes": 4032,
+          "comments": 63,
+          "viewsPerDay": 28930,
+          "score": 122.7,
           "topics": [
-            "Claude Code",
-            "Automation"
+            "Claude Code"
           ],
           "primaryTopic": "Claude Code",
-          "url": "https://www.youtube.com/watch?v=2f7qW3ICqIY"
+          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4"
         },
         {
-          "videoId": "85Avki4ihNE",
-          "title": "This Claude Skill Changed Web Design Forever! (i wish someone showed me this before)",
-          "channelId": "UCC6nGrp8G1v_BQNwcvyXArQ",
-          "channelTitle": "Create With AI",
-          "publishedAt": "2026-11-20T04:22:44Z",
-          "thumbnail": "https://i.ytimg.com/vi/85Avki4ihNE/maxresdefault.jpg",
-          "durationSeconds": 633,
-          "duration": "10:33",
-          "views": 64657,
-          "likes": 1355,
-          "comments": 25,
-          "viewsPerDay": 6699,
-          "score": 107.43,
+          "videoId": "pI6eyqcmTWo",
+          "title": "Cursor Just Became Grok Build (I Tested It)",
+          "channelId": "UCRgHu-iHp517vClgDe1IU0w",
+          "channelTitle": "Jordan Rafealov",
+          "publishedAt": "2026-12-01T21:27:52Z",
+          "thumbnail": "https://i.ytimg.com/vi/pI6eyqcmTWo/maxresdefault.jpg",
+          "durationSeconds": 574,
+          "duration": "9:34",
+          "views": 20048,
+          "likes": 155,
+          "comments": 11,
+          "viewsPerDay": 4060,
+          "score": 120.76,
           "topics": [
-            "Web design coding"
+            "Cursor"
           ],
-          "primaryTopic": "Web design coding",
-          "url": "https://www.youtube.com/watch?v=85Avki4ihNE"
+          "primaryTopic": "Cursor",
+          "url": "https://www.youtube.com/watch?v=pI6eyqcmTWo"
         },
         {
-          "videoId": "pe5UVqFWaI8",
-          "title": "I Automated My Entire Coding Workflow With Just One Button!",
-          "channelId": "UC8rR-i29Io48fD3bDd0paZw",
-          "channelTitle": "Saumya Singh",
-          "publishedAt": "2026-11-22T11:30:03Z",
-          "thumbnail": "https://i.ytimg.com/vi/pe5UVqFWaI8/maxresdefault.jpg",
-          "durationSeconds": 909,
-          "duration": "15:09",
-          "views": 14649,
-          "likes": 281,
-          "comments": 54,
-          "viewsPerDay": 1992,
-          "score": 106.89,
+          "videoId": "Iyg_0vJxnSc",
+          "title": "How to Make Ricks Clips Style Stickman Animated Shorts with Gemini 4 Neon",
+          "channelId": "UCesguRPi-VQ4tJEHVOfMumg",
+          "channelTitle": "NextStepYT",
+          "publishedAt": "2026-11-25T10:30:26Z",
+          "thumbnail": "https://i.ytimg.com/vi/Iyg_0vJxnSc/maxresdefault.jpg",
+          "durationSeconds": 665,
+          "duration": "11:05",
+          "views": 308266,
+          "likes": 7864,
+          "comments": 3700,
+          "viewsPerDay": 27054,
+          "score": 119.32,
+          "topics": [
+            "Claude Code"
+          ],
+          "primaryTopic": "Claude Code",
+          "url": "https://www.youtube.com/watch?v=Iyg_0vJxnSc"
+        },
+        {
+          "videoId": "agy1fKprBZ0",
+          "title": "Cursor Is Now Grok Build (And It Runs Claude & Grok Bot Apps)",
+          "channelId": "UCf6AGqO98eGk11nfazociVQ",
+          "channelTitle": "ByteGrad",
+          "publishedAt": "2026-12-02T17:45:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/agy1fKprBZ0/maxresdefault.jpg",
+          "durationSeconds": 1045,
+          "duration": "17:25",
+          "views": 10938,
+          "likes": 51,
+          "comments": 14,
+          "viewsPerDay": 2673,
+          "score": 118.05,
+          "topics": [
+            "Cursor"
+          ],
+          "primaryTopic": "Cursor",
+          "url": "https://www.youtube.com/watch?v=agy1fKprBZ0"
+        },
+        {
+          "videoId": "ax2YxODTQkg",
+          "title": "How to Use Claude Code with Instagram Edits for Faster Editing",
+          "channelId": "UC0T6MVd3wQDB5ICAe45OxaQ",
+          "channelTitle": "WsCube Tech",
+          "publishedAt": "2026-12-01T13:34:40Z",
+          "thumbnail": "https://i.ytimg.com/vi/ax2YxODTQkg/maxresdefault.jpg",
+          "durationSeconds": 645,
+          "duration": "10:45",
+          "views": 12646,
+          "likes": 205,
+          "comments": 7,
+          "viewsPerDay": 2401,
+          "score": 115.51,
           "topics": [
             "Automation"
           ],
           "primaryTopic": "Automation",
-          "url": "https://www.youtube.com/watch?v=pe5UVqFWaI8"
+          "url": "https://www.youtube.com/watch?v=ax2YxODTQkg"
         },
         {
-          "videoId": "8GCqVb4c_yQ",
-          "title": "Claude Code: How to Build & Deploy Your First AI App",
-          "channelId": "UC3i3qKQ5aR_guegQj5bhOMw",
-          "channelTitle": "Zinho Automates",
-          "publishedAt": "2026-11-20T14:31:45Z",
-          "thumbnail": "https://i.ytimg.com/vi/8GCqVb4c_yQ/maxresdefault.jpg",
-          "durationSeconds": 710,
-          "duration": "11:50",
-          "views": 70101,
-          "likes": 0,
-          "comments": 24,
-          "viewsPerDay": 7596,
-          "score": 104.44,
+          "videoId": "LiF75cnpSKM",
+          "title": "Don't Waste Time, Here’s Which One You Should Choose (Herdr, Orca, Rex, T3 Code)",
+          "channelId": "UCpmdoHc-DUViBSQve7m3Ycw",
+          "channelTitle": "lustoykov",
+          "publishedAt": "2026-11-28T14:43:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/LiF75cnpSKM/maxresdefault.jpg",
+          "durationSeconds": 1075,
+          "duration": "17:55",
+          "views": 67776,
+          "likes": 687,
+          "comments": 160,
+          "viewsPerDay": 8247,
+          "score": 115.38,
           "topics": [
-            "Automation"
+            "Cursor"
           ],
-          "primaryTopic": "Automation",
-          "url": "https://www.youtube.com/watch?v=8GCqVb4c_yQ"
+          "primaryTopic": "Cursor",
+          "url": "https://www.youtube.com/watch?v=LiF75cnpSKM"
+        },
+        {
+          "videoId": "dfGifpSSCfM",
+          "title": "How I Edit Videos for Free with Google Antigravity",
+          "channelId": "UCy6kkBawxuboFciC-H6wZoA",
+          "channelTitle": "Mo.D | AI on Easy Mode",
+          "publishedAt": "2026-11-24T19:17:27Z",
+          "thumbnail": "https://i.ytimg.com/vi/dfGifpSSCfM/maxresdefault.jpg",
+          "durationSeconds": 544,
+          "duration": "9:04",
+          "views": 705264,
+          "likes": 14977,
+          "comments": 639,
+          "viewsPerDay": 58633,
+          "score": 115.07,
+          "topics": [
+            "Claude Code"
+          ],
+          "primaryTopic": "Claude Code",
+          "url": "https://www.youtube.com/watch?v=dfGifpSSCfM"
         }
       ]
     },
@@ -1511,248 +1502,251 @@
       "description": "Engines, level design, shaders, procedural systems, game art and indie workflows.",
       "topics": [
         {
-          "label": "Game AI",
-          "score": 1449.05,
+          "label": "Unreal Engine",
+          "score": 1306.95,
           "videoCount": 14
+        },
+        {
+          "label": "Game AI",
+          "score": 1298.33,
+          "videoCount": 13
         },
         {
           "label": "Indie dev",
-          "score": 1224.33,
+          "score": 1181.95,
           "videoCount": 12
         },
         {
-          "label": "Unreal Engine",
-          "score": 1188.34,
-          "videoCount": 14
-        },
-        {
           "label": "Unity",
-          "score": 830.34,
-          "videoCount": 10
-        },
-        {
-          "label": "Level design",
-          "score": 579.07,
-          "videoCount": 6
+          "score": 931.36,
+          "videoCount": 9
         },
         {
           "label": "Godot",
-          "score": 535.42,
-          "videoCount": 7
+          "score": 890.32,
+          "videoCount": 9
         },
         {
           "label": "Procedural worlds",
-          "score": 391.02,
-          "videoCount": 6
+          "score": 630.17,
+          "videoCount": 7
+        },
+        {
+          "label": "Level design",
+          "score": 255.35,
+          "videoCount": 3
         },
         {
           "label": "Shaders",
-          "score": 81.57,
+          "score": 62.38,
           "videoCount": 1
         }
       ],
       "videos": [
         {
-          "videoId": "HneWznyXsSo",
-          "title": "The SECRET to making AWESOME Games with AI!",
-          "channelId": "UCFK6NCbuCIVzA6Yj1G_ZqCg",
-          "channelTitle": "Code Monkey",
-          "publishedAt": "2026-11-28T16:00:33Z",
-          "thumbnail": "https://i.ytimg.com/vi/HneWznyXsSo/maxresdefault.jpg",
-          "durationSeconds": 599,
-          "duration": "9:59",
-          "views": 27608,
-          "likes": 782,
-          "comments": 130,
-          "viewsPerDay": 23648,
-          "score": 176.15,
+          "videoId": "DdIe9pIyoy0",
+          "title": "Watch This Before You Start Making Your First Game With AI",
+          "channelId": "UCRW08KcTVjXEmBzBsVl7XjA",
+          "channelTitle": "Stefan 3D AI",
+          "publishedAt": "2026-12-02T12:30:01Z",
+          "thumbnail": "https://i.ytimg.com/vi/DdIe9pIyoy0/maxresdefault.jpg",
+          "durationSeconds": 1837,
+          "duration": "30:37",
+          "views": 127856,
+          "likes": 2412,
+          "comments": 231,
+          "viewsPerDay": 29655,
+          "score": 181.78,
           "topics": [
+            "Unreal Engine",
+            "Unity",
+            "Godot",
+            "Game AI",
             "Indie dev"
           ],
-          "primaryTopic": "Indie dev",
-          "url": "https://www.youtube.com/watch?v=HneWznyXsSo"
+          "primaryTopic": "Unreal Engine",
+          "url": "https://www.youtube.com/watch?v=DdIe9pIyoy0"
         },
         {
-          "videoId": "h4tHDFCPmQE",
-          "title": "Vibe Coding vs. Agentic Coding: Which Should You Use?",
-          "channelId": "UCKWaEZ-_VweaEx1j62do_vQ",
-          "channelTitle": "IBM Technology",
-          "publishedAt": "2026-11-23T12:00:09Z",
-          "thumbnail": "https://i.ytimg.com/vi/h4tHDFCPmQE/maxresdefault.jpg",
-          "durationSeconds": 517,
-          "duration": "8:37",
-          "views": 780021,
-          "likes": 7394,
-          "comments": 645,
-          "viewsPerDay": 123140,
-          "score": 158.55,
+          "videoId": "V6bUc1PJbZU",
+          "title": "Godot Finally Gets Console Support! 🎮🎉🥳",
+          "channelId": "UCr-5TdGkKszdbboXXsFZJTQ",
+          "channelTitle": "Gamefromscratch",
+          "publishedAt": "2026-12-04T15:11:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/V6bUc1PJbZU/maxresdefault.jpg",
+          "durationSeconds": 424,
+          "duration": "7:04",
+          "views": 52996,
+          "likes": 1441,
+          "comments": 202,
+          "viewsPerDay": 24094,
+          "score": 170.52,
           "topics": [
-            "Game AI"
+            "Godot"
           ],
-          "primaryTopic": "Game AI",
-          "url": "https://www.youtube.com/watch?v=h4tHDFCPmQE"
+          "primaryTopic": "Godot",
+          "url": "https://www.youtube.com/watch?v=V6bUc1PJbZU"
         },
         {
-          "videoId": "vaBXevoYD4Y",
-          "title": "Everything New In Unreal Engine 5.9!",
-          "channelId": "UCp1e34nrTQqVXkNU5ekH9CQ",
-          "channelTitle": "Smart Poly",
-          "publishedAt": "2026-11-25T16:30:18Z",
-          "thumbnail": "https://i.ytimg.com/vi/vaBXevoYD4Y/maxresdefault.jpg",
-          "durationSeconds": 1102,
-          "duration": "18:22",
-          "views": 163947,
-          "likes": 1836,
-          "comments": 204,
-          "viewsPerDay": 39536,
-          "score": 158.14,
+          "videoId": "xGdoryVwfHU",
+          "title": "How I Create N64 Style Graphics Using Modern Software",
+          "channelId": "UCP9t1NNNaJkjDVksui8pBtA",
+          "channelTitle": "Bilsu 64",
+          "publishedAt": "2026-12-02T22:33:52Z",
+          "thumbnail": "https://i.ytimg.com/vi/xGdoryVwfHU/maxresdefault.jpg",
+          "durationSeconds": 1575,
+          "duration": "26:15",
+          "views": 72134,
+          "likes": 1730,
+          "comments": 112,
+          "viewsPerDay": 18534,
+          "score": 154.35,
           "topics": [
             "Unreal Engine"
           ],
           "primaryTopic": "Unreal Engine",
-          "url": "https://www.youtube.com/watch?v=vaBXevoYD4Y"
+          "url": "https://www.youtube.com/watch?v=xGdoryVwfHU"
         },
         {
-          "videoId": "XX99tMlUcZw",
-          "title": "My thoughts on AI Game Dev and the future of this channel.",
-          "channelId": "UCFK6NCbuCIVzA6Yj1G_ZqCg",
-          "channelTitle": "Code Monkey",
-          "publishedAt": "2026-11-21T16:48:51Z",
-          "thumbnail": "https://i.ytimg.com/vi/XX99tMlUcZw/maxresdefault.jpg",
-          "durationSeconds": 1726,
-          "duration": "28:46",
-          "views": 133820,
-          "likes": 4289,
-          "comments": 1430,
-          "viewsPerDay": 16452,
-          "score": 147.14,
+          "videoId": "rAht11qJka0",
+          "title": "I Spent 2 Weeks Making A Game With Claude... It's Playable",
+          "channelId": "UCyf25GpFdB5NhNyzPhc_T6w",
+          "channelTitle": "Clydiie",
+          "publishedAt": "2026-11-28T18:59:03Z",
+          "thumbnail": "https://i.ytimg.com/vi/rAht11qJka0/maxresdefault.jpg",
+          "durationSeconds": 958,
+          "duration": "15:58",
+          "views": 495765,
+          "likes": 8686,
+          "comments": 420,
+          "viewsPerDay": 61653,
+          "score": 147.12,
           "topics": [
-            "Unity",
             "Game AI",
             "Indie dev"
           ],
-          "primaryTopic": "Unity",
-          "url": "https://www.youtube.com/watch?v=XX99tMlUcZw"
+          "primaryTopic": "Game AI",
+          "url": "https://www.youtube.com/watch?v=rAht11qJka0"
         },
         {
-          "videoId": "xx4iAFq6ShY",
-          "title": "The Invisible Work of Environment Art in Quake Mapping",
+          "videoId": "sVPSnXcIRHU",
+          "title": "Why Every Environment Artist Swears by the Grid",
           "channelId": "UCCsmLi9hhpDmTiPS_r1rHIg",
           "channelTitle": "Grit Gaming",
-          "publishedAt": "2026-11-27T12:00:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/xx4iAFq6ShY/maxresdefault.jpg",
-          "durationSeconds": 715,
-          "duration": "11:55",
-          "views": 7508,
-          "likes": 281,
-          "comments": 62,
-          "viewsPerDay": 3216,
-          "score": 146.74,
+          "publishedAt": "2026-12-04T12:00:38Z",
+          "thumbnail": "https://i.ytimg.com/vi/sVPSnXcIRHU/maxresdefault.jpg",
+          "durationSeconds": 747,
+          "duration": "12:27",
+          "views": 7750,
+          "likes": 221,
+          "comments": 46,
+          "viewsPerDay": 3324,
+          "score": 142.45,
           "topics": [
             "Level design"
           ],
           "primaryTopic": "Level design",
-          "url": "https://www.youtube.com/watch?v=xx4iAFq6ShY"
+          "url": "https://www.youtube.com/watch?v=sVPSnXcIRHU"
         },
         {
-          "videoId": "iRUzXCqwjz8",
-          "title": "I Made GTA 6 In Roblox!",
-          "channelId": "UCj4hfQEWcGtF08SLEZCZc5Q",
-          "channelTitle": "Vindooly",
-          "publishedAt": "2026-11-22T19:30:20Z",
-          "thumbnail": "https://i.ytimg.com/vi/iRUzXCqwjz8/maxresdefault.jpg",
-          "durationSeconds": 871,
-          "duration": "14:31",
-          "views": 251511,
-          "likes": 2706,
-          "comments": 370,
-          "viewsPerDay": 35819,
+          "videoId": "M7pGx2iozvU",
+          "title": "I'm Making a Creature Combiner game - Devlog",
+          "channelId": "UCtUeziXLa_x3vvdzUinqE8w",
+          "channelTitle": "Codeer",
+          "publishedAt": "2026-11-30T17:54:04Z",
+          "thumbnail": "https://i.ytimg.com/vi/M7pGx2iozvU/maxresdefault.jpg",
+          "durationSeconds": 411,
+          "duration": "6:51",
+          "views": 66088,
+          "likes": 2180,
+          "comments": 223,
+          "viewsPerDay": 10858,
           "score": 139.54,
           "topics": [
-            "Game AI"
+            "Procedural worlds"
           ],
-          "primaryTopic": "Game AI",
-          "url": "https://www.youtube.com/watch?v=iRUzXCqwjz8"
+          "primaryTopic": "Procedural worlds",
+          "url": "https://www.youtube.com/watch?v=M7pGx2iozvU"
         },
         {
-          "videoId": "BJ6RyS9zLxM",
-          "title": "The Gilla VR Situation Keeps Getting Worse",
-          "channelId": "UCMEd2LRko8v1-XA_HQto_UQ",
-          "channelTitle": "Nostalicy",
-          "publishedAt": "2026-11-21T13:00:00Z",
-          "thumbnail": "https://i.ytimg.com/vi/BJ6RyS9zLxM/maxresdefault.jpg",
-          "durationSeconds": 500,
-          "duration": "8:20",
-          "views": 370382,
-          "likes": 5103,
-          "comments": 1516,
-          "viewsPerDay": 44663,
-          "score": 136.96,
+          "videoId": "yA1kqJ2inmc",
+          "title": "Godot 4.8 FINALLY Added What Devs Begged For",
+          "channelId": "UCN5oRj4nn1qVRzOadVc97MQ",
+          "channelTitle": "Red Indie Games",
+          "publishedAt": "2026-11-30T15:00:07Z",
+          "thumbnail": "https://i.ytimg.com/vi/yA1kqJ2inmc/maxresdefault.jpg",
+          "durationSeconds": 484,
+          "duration": "8:04",
+          "views": 47085,
+          "likes": 1203,
+          "comments": 90,
+          "viewsPerDay": 7586,
+          "score": 130.42,
+          "topics": [
+            "Godot"
+          ],
+          "primaryTopic": "Godot",
+          "url": "https://www.youtube.com/watch?v=yA1kqJ2inmc"
+        },
+        {
+          "videoId": "hfoR-p6pQ-o",
+          "title": "One guy's first Steam game made a fortune in 7 days",
+          "channelId": "UCKNoqe5MRhaZPZpSK0bWfyg",
+          "channelTitle": "Jordan Hong Tai",
+          "publishedAt": "2026-11-28T03:27:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/hfoR-p6pQ-o/maxresdefault.jpg",
+          "durationSeconds": 394,
+          "duration": "6:34",
+          "views": 148105,
+          "likes": 2195,
+          "comments": 313,
+          "viewsPerDay": 17047,
+          "score": 122.46,
           "topics": [
             "Game AI"
           ],
           "primaryTopic": "Game AI",
-          "url": "https://www.youtube.com/watch?v=BJ6RyS9zLxM"
+          "url": "https://www.youtube.com/watch?v=hfoR-p6pQ-o"
         },
         {
-          "videoId": "TDjW515EfbA",
-          "title": "I Don't Care If AI Steals My Game",
-          "channelId": "UChzRJQ-MbpcIxFT5YLW1R9w",
-          "channelTitle": "Juniper Dev",
-          "publishedAt": "2026-11-18T20:45:19Z",
-          "thumbnail": "https://i.ytimg.com/vi/TDjW515EfbA/maxresdefault.jpg",
-          "durationSeconds": 980,
-          "duration": "16:20",
-          "views": 1199786,
-          "likes": 41223,
-          "comments": 4073,
-          "viewsPerDay": 109373,
-          "score": 133.86,
+          "videoId": "LA3539Y50Qo",
+          "title": "Random Lines, Circles and Falling Sand: 4 Ways to Build Terrain",
+          "channelId": "UCd-xzXom9ar_ext8Q6WB0GA",
+          "channelTitle": "Rogue's Den",
+          "publishedAt": "2026-12-01T17:00:33Z",
+          "thumbnail": "https://i.ytimg.com/vi/LA3539Y50Qo/maxresdefault.jpg",
+          "durationSeconds": 453,
+          "duration": "7:33",
+          "views": 10781,
+          "likes": 366,
+          "comments": 14,
+          "viewsPerDay": 2104,
+          "score": 121.82,
           "topics": [
-            "Game AI"
+            "Procedural worlds"
           ],
-          "primaryTopic": "Game AI",
-          "url": "https://www.youtube.com/watch?v=TDjW515EfbA"
+          "primaryTopic": "Procedural worlds",
+          "url": "https://www.youtube.com/watch?v=LA3539Y50Qo"
         },
         {
-          "videoId": "2k2rsxl7djM",
-          "title": "My BEST Workflow for Ai Game Dev With Claude fable 5.2 Blender Godot",
-          "channelId": "UCvvd2QBVcOletZqoyuXr-IQ",
-          "channelTitle": "JC BuenaVentura",
-          "publishedAt": "2026-11-24T22:39:59Z",
-          "thumbnail": "https://i.ytimg.com/vi/2k2rsxl7djM/maxresdefault.jpg",
-          "durationSeconds": 612,
-          "duration": "10:12",
-          "views": 18930,
-          "likes": 173,
-          "comments": 31,
-          "viewsPerDay": 3871,
-          "score": 121.73,
+          "videoId": "snRNMoKVvMk",
+          "title": "Dont overcomplicate making your game's trailer",
+          "channelId": "UCHUgO0pyXWkGnQUYp5JgoUg",
+          "channelTitle": "BiteMe Games",
+          "publishedAt": "2026-12-01T17:30:28Z",
+          "thumbnail": "https://i.ytimg.com/vi/snRNMoKVvMk/maxresdefault.jpg",
+          "durationSeconds": 1511,
+          "duration": "25:11",
+          "views": 11033,
+          "likes": 240,
+          "comments": 25,
+          "viewsPerDay": 2162,
+          "score": 118.31,
           "topics": [
             "Indie dev"
           ],
           "primaryTopic": "Indie dev",
-          "url": "https://www.youtube.com/watch?v=2k2rsxl7djM"
-        },
-        {
-          "videoId": "rjGZzdQr9dA",
-          "title": "The FASTEST Way To Make 2,000,000 Robux with an AI VIRAL Roblox Game (NO BULLSH*T)",
-          "channelId": "UC_v0qho-Wg6KQ6UWDs53JoA",
-          "channelTitle": "Ropilot AI",
-          "publishedAt": "2026-11-21T01:12:33Z",
-          "thumbnail": "https://i.ytimg.com/vi/rjGZzdQr9dA/maxresdefault.jpg",
-          "durationSeconds": 476,
-          "duration": "7:56",
-          "views": 134446,
-          "likes": 2208,
-          "comments": 146,
-          "viewsPerDay": 15306,
-          "score": 120.52,
-          "topics": [
-            "Game AI"
-          ],
-          "primaryTopic": "Game AI",
-          "url": "https://www.youtube.com/watch?v=rjGZzdQr9dA"
+          "url": "https://www.youtube.com/watch?v=snRNMoKVvMk"
         }
       ]
     },
@@ -1762,47 +1756,187 @@
       "description": "Editing, lighting, cameras, retouching and practical photography workflows.",
       "topics": [
         {
-          "label": "AI photography",
-          "score": 1242.11,
-          "videoCount": 13
-        },
-        {
           "label": "Photo editing",
-          "score": 1227.67,
+          "score": 1154.91,
           "videoCount": 15
         },
         {
           "label": "Lightroom",
-          "score": 1164.18,
+          "score": 1147.29,
           "videoCount": 14
         },
         {
+          "label": "AI photography",
+          "score": 955.79,
+          "videoCount": 11
+        },
+        {
           "label": "Color workflow",
-          "score": 1052.02,
-          "videoCount": 13
+          "score": 893.67,
+          "videoCount": 12
         },
         {
           "label": "Composition",
-          "score": 1010.39,
-          "videoCount": 11
+          "score": 595.76,
+          "videoCount": 8
         },
         {
           "label": "Retouching",
-          "score": 816.81,
-          "videoCount": 11
-        },
-        {
-          "label": "Camera tools",
-          "score": 532.98,
-          "videoCount": 7
+          "score": 543.9,
+          "videoCount": 9
         },
         {
           "label": "Lighting",
-          "score": 150.05,
-          "videoCount": 2
+          "score": 224.22,
+          "videoCount": 4
+        },
+        {
+          "label": "Camera tools",
+          "score": 152.99,
+          "videoCount": 3
         }
       ],
       "videos": [
+        {
+          "videoId": "EfvFF3s1wgA",
+          "title": "Lightroom Finally Did What We’ve Wanted for Years",
+          "channelId": "UCujr_HrX3ThMb34DV5YXHIg",
+          "channelTitle": "Mark Denney",
+          "publishedAt": "2026-12-02T17:30:18Z",
+          "thumbnail": "https://i.ytimg.com/vi/EfvFF3s1wgA/maxresdefault.jpg",
+          "durationSeconds": 1129,
+          "duration": "18:49",
+          "views": 220806,
+          "likes": 4714,
+          "comments": 240,
+          "viewsPerDay": 53817,
+          "score": 166.7,
+          "topics": [
+            "Lightroom"
+          ],
+          "primaryTopic": "Lightroom",
+          "url": "https://www.youtube.com/watch?v=EfvFF3s1wgA"
+        },
+        {
+          "videoId": "QRMyL7LYOKM",
+          "title": "The Perfect Hasselblad Portrait Lens?",
+          "channelId": "UCbb9yNZUjrPJFhj8Sgx8sZg",
+          "channelTitle": "Albrecht Voss",
+          "publishedAt": "2026-12-03T12:00:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/QRMyL7LYOKM/maxresdefault.jpg",
+          "durationSeconds": 845,
+          "duration": "14:05",
+          "views": 9138,
+          "likes": 346,
+          "comments": 64,
+          "viewsPerDay": 2743,
+          "score": 139.91,
+          "topics": [
+            "Photo editing"
+          ],
+          "primaryTopic": "Photo editing",
+          "url": "https://www.youtube.com/watch?v=QRMyL7LYOKM"
+        },
+        {
+          "videoId": "WpbO3LCtT2k",
+          "title": "Better than Lightroom? Epic Free Cross-Platform RAW Photo Editor Built on darktable & RAWTherapee",
+          "channelId": "UCHZi12wLV2bWiGTWHGtFJNw",
+          "channelTitle": "Andy Hutchinson",
+          "publishedAt": "2026-11-28T08:08:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/WpbO3LCtT2k/maxresdefault.jpg",
+          "durationSeconds": 1419,
+          "duration": "23:39",
+          "views": 76945,
+          "likes": 2629,
+          "comments": 568,
+          "viewsPerDay": 9060,
+          "score": 126.24,
+          "topics": [
+            "Photo editing"
+          ],
+          "primaryTopic": "Photo editing",
+          "url": "https://www.youtube.com/watch?v=WpbO3LCtT2k"
+        },
+        {
+          "videoId": "GrFez9F0TF4",
+          "title": "I Made Viral NEW AI Animation Videos Using Claude (FREE Skill)",
+          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
+          "channelTitle": "Higgsfield AI",
+          "publishedAt": "2026-11-27T09:55:37Z",
+          "thumbnail": "https://i.ytimg.com/vi/GrFez9F0TF4/maxresdefault.jpg",
+          "durationSeconds": 650,
+          "duration": "10:50",
+          "views": 272483,
+          "likes": 4032,
+          "comments": 63,
+          "viewsPerDay": 28930,
+          "score": 122.7,
+          "topics": [
+            "AI photography"
+          ],
+          "primaryTopic": "AI photography",
+          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4"
+        },
+        {
+          "videoId": "pdIa9yOkL40",
+          "title": "Luminar Neo 1.29: NEW Masking Tool Tutorial – 3 Practical Examples!",
+          "channelId": "UCEuTAStNQVlQ0ApGPnNy_hw",
+          "channelTitle": "Take Better Photos",
+          "publishedAt": "2026-12-04T14:43:10Z",
+          "thumbnail": "https://i.ytimg.com/vi/pdIa9yOkL40/maxresdefault.jpg",
+          "durationSeconds": 473,
+          "duration": "7:53",
+          "views": 2861,
+          "likes": 52,
+          "comments": 1,
+          "viewsPerDay": 1289,
+          "score": 119.28,
+          "topics": [
+            "AI photography"
+          ],
+          "primaryTopic": "AI photography",
+          "url": "https://www.youtube.com/watch?v=pdIa9yOkL40"
+        },
+        {
+          "videoId": "24VAPXPQRIE",
+          "title": "How to Color Grade a Full Project in DaVinci Resolve (Start to Finish)",
+          "channelId": "UCzcObSTgFA9hdMc6rR1irDA",
+          "channelTitle": "Sirmee",
+          "publishedAt": "2026-12-01T10:15:12Z",
+          "thumbnail": "https://i.ytimg.com/vi/24VAPXPQRIE/maxresdefault.jpg",
+          "durationSeconds": 2213,
+          "duration": "36:53",
+          "views": 7837,
+          "likes": 201,
+          "comments": 30,
+          "viewsPerDay": 1450,
+          "score": 114.33,
+          "topics": [
+            "Color workflow"
+          ],
+          "primaryTopic": "Color workflow",
+          "url": "https://www.youtube.com/watch?v=24VAPXPQRIE"
+        },
+        {
+          "videoId": "2LagjN1mGu0",
+          "title": "The New Way I'm Editing Real Estate Photos! (with AI)",
+          "channelId": "UC45G0IAffdmz_u9PzTJtBxg",
+          "channelTitle": "Andrei Restrepo",
+          "publishedAt": "2026-11-30T14:37:36Z",
+          "thumbnail": "https://i.ytimg.com/vi/2LagjN1mGu0/maxresdefault.jpg",
+          "durationSeconds": 1049,
+          "duration": "17:29",
+          "views": 4717,
+          "likes": 94,
+          "comments": 31,
+          "viewsPerDay": 758,
+          "score": 102.31,
+          "topics": [
+            "AI photography"
+          ],
+          "primaryTopic": "AI photography",
+          "url": "https://www.youtube.com/watch?v=2LagjN1mGu0"
+        },
         {
           "videoId": "LzHIO2xJ-1E",
           "title": "Is Lightroom Labelling YOUR Photos as AI?",
@@ -1812,11 +1946,11 @@
           "thumbnail": "https://i.ytimg.com/vi/LzHIO2xJ-1E/maxresdefault.jpg",
           "durationSeconds": 726,
           "duration": "12:06",
-          "views": 58431,
-          "likes": 1139,
-          "comments": 196,
-          "viewsPerDay": 14290,
-          "score": 149.25,
+          "views": 94679,
+          "likes": 1623,
+          "comments": 251,
+          "viewsPerDay": 8540,
+          "score": 102.11,
           "topics": [
             "Lightroom"
           ],
@@ -1824,24 +1958,24 @@
           "url": "https://www.youtube.com/watch?v=LzHIO2xJ-1E"
         },
         {
-          "videoId": "ydIXJTaL6U0",
-          "title": "I Turned Digital Photos into a Creative Product Campaign with AI | PixVerse Canvas",
-          "channelId": "UCu2W3VLirZdnxsKbN3eiYEw",
-          "channelTitle": "NexcopeAI",
-          "publishedAt": "2026-11-26T17:46:49Z",
-          "thumbnail": "https://i.ytimg.com/vi/ydIXJTaL6U0/maxresdefault.jpg",
-          "durationSeconds": 459,
-          "duration": "7:39",
-          "views": 11335,
-          "likes": 552,
-          "comments": 21,
-          "viewsPerDay": 3664,
-          "score": 145.24,
+          "videoId": "604Q8iexI2Q",
+          "title": "\"I Stopped Chasing Subjects in Street Photography.\"",
+          "channelId": "UCg_Z6ZUt_FnQsRuebCOd7pQ",
+          "channelTitle": "Richard Brockwell ( Black and White Photography )",
+          "publishedAt": "2026-11-27T15:30:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/604Q8iexI2Q/maxresdefault.jpg",
+          "durationSeconds": 372,
+          "duration": "6:12",
+          "views": 25756,
+          "likes": 443,
+          "comments": 25,
+          "viewsPerDay": 2804,
+          "score": 99.52,
           "topics": [
             "Composition"
           ],
           "primaryTopic": "Composition",
-          "url": "https://www.youtube.com/watch?v=ydIXJTaL6U0"
+          "url": "https://www.youtube.com/watch?v=604Q8iexI2Q"
         },
         {
           "videoId": "zofWQwSIlgw",
@@ -1852,156 +1986,16 @@
           "thumbnail": "https://i.ytimg.com/vi/zofWQwSIlgw/maxresdefault.jpg",
           "durationSeconds": 981,
           "duration": "16:21",
-          "views": 37732,
-          "likes": 1325,
-          "comments": 30,
-          "viewsPerDay": 8705,
-          "score": 145.23,
+          "views": 51248,
+          "likes": 1567,
+          "comments": 36,
+          "viewsPerDay": 4522,
+          "score": 97.16,
           "topics": [
             "Composition"
           ],
           "primaryTopic": "Composition",
           "url": "https://www.youtube.com/watch?v=zofWQwSIlgw"
-        },
-        {
-          "videoId": "YUJhYfBYIx0",
-          "title": "I Ignored this Lightroom Plugin for 8 Years",
-          "channelId": "UCujr_HrX3ThMb34DV5YXHIg",
-          "channelTitle": "Mark Denney",
-          "publishedAt": "2026-11-25T17:30:28Z",
-          "thumbnail": "https://i.ytimg.com/vi/YUJhYfBYIx0/maxresdefault.jpg",
-          "durationSeconds": 811,
-          "duration": "13:31",
-          "views": 29236,
-          "likes": 1004,
-          "comments": 43,
-          "viewsPerDay": 7122,
-          "score": 143.87,
-          "topics": [
-            "Photo editing"
-          ],
-          "primaryTopic": "Photo editing",
-          "url": "https://www.youtube.com/watch?v=YUJhYfBYIx0"
-        },
-        {
-          "videoId": "8ruTQvDE5Lw",
-          "title": "LIVE 🔴 Cinematic Color Grading Masterclass in Premiere Pro & Lightroom | RAW to Cinematic Look",
-          "channelId": "UClXCpoGhz7_Jj_A85CkOz-g",
-          "channelTitle": "SB Pictures",
-          "publishedAt": "2026-11-26T05:27:28Z",
-          "thumbnail": "https://i.ytimg.com/vi/8ruTQvDE5Lw/maxresdefault.jpg",
-          "durationSeconds": 3221,
-          "duration": "53:41",
-          "views": 12193,
-          "likes": 509,
-          "comments": 26,
-          "viewsPerDay": 3380,
-          "score": 139.37,
-          "topics": [
-            "Color workflow"
-          ],
-          "primaryTopic": "Color workflow",
-          "url": "https://www.youtube.com/watch?v=8ruTQvDE5Lw"
-        },
-        {
-          "videoId": "2DnPyO-nSJY",
-          "title": "Unfortunately... the new Lightroom updates are too good",
-          "channelId": "UCxhPkNnb4c82owMdEIHUAOg",
-          "channelTitle": "THAT ICELANDIC GUY.",
-          "publishedAt": "2026-11-24T13:53:58Z",
-          "thumbnail": "https://i.ytimg.com/vi/2DnPyO-nSJY/maxresdefault.jpg",
-          "durationSeconds": 554,
-          "duration": "9:14",
-          "views": 68448,
-          "likes": 987,
-          "comments": 52,
-          "viewsPerDay": 13024,
-          "score": 137.6,
-          "topics": [
-            "Lightroom"
-          ],
-          "primaryTopic": "Lightroom",
-          "url": "https://www.youtube.com/watch?v=2DnPyO-nSJY"
-        },
-        {
-          "videoId": "R6adVrcOies",
-          "title": "The 6-Step Editing Workflow I Use on Every Wildlife Photo (DxO PhotoLab 10)",
-          "channelId": "UCs16fn0-9AL-OnyeOLp6OJg",
-          "channelTitle": "Chiara Talia - Wildlife Photography",
-          "publishedAt": "2026-11-27T12:55:46Z",
-          "thumbnail": "https://i.ytimg.com/vi/R6adVrcOies/maxresdefault.jpg",
-          "durationSeconds": 1197,
-          "duration": "19:57",
-          "views": 5126,
-          "likes": 132,
-          "comments": 22,
-          "viewsPerDay": 2233,
-          "score": 133.99,
-          "topics": [
-            "Retouching"
-          ],
-          "primaryTopic": "Retouching",
-          "url": "https://www.youtube.com/watch?v=R6adVrcOies"
-        },
-        {
-          "videoId": "kxLjzcfGJoQ",
-          "title": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE",
-          "channelId": "UC4zyMdFPl2uOPQLfY2p3xrQ",
-          "channelTitle": "Learn AI with Ritika",
-          "publishedAt": "2026-11-22T08:59:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/kxLjzcfGJoQ/maxresdefault.jpg",
-          "durationSeconds": 420,
-          "duration": "7:00",
-          "views": 119757,
-          "likes": 1395,
-          "comments": 351,
-          "viewsPerDay": 16054,
-          "score": 128.45,
-          "topics": [
-            "AI photography"
-          ],
-          "primaryTopic": "AI photography",
-          "url": "https://www.youtube.com/watch?v=kxLjzcfGJoQ"
-        },
-        {
-          "videoId": "oqtXc0yI1S8",
-          "title": "72 Hours to Make a Luxury Ad: Claude + Higgsfield AI Workflow",
-          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
-          "channelTitle": "Higgsfield AI",
-          "publishedAt": "2026-11-21T14:54:53Z",
-          "thumbnail": "https://i.ytimg.com/vi/oqtXc0yI1S8/maxresdefault.jpg",
-          "durationSeconds": 1634,
-          "duration": "27:14",
-          "views": 151468,
-          "likes": 2343,
-          "comments": 61,
-          "viewsPerDay": 18442,
-          "score": 125.26,
-          "topics": [
-            "AI photography"
-          ],
-          "primaryTopic": "AI photography",
-          "url": "https://www.youtube.com/watch?v=oqtXc0yI1S8"
-        },
-        {
-          "videoId": "fmGqmCZ5SnQ",
-          "title": "Capturing Fall Colors with Fresh Snow | Landscape Photography",
-          "channelId": "UCxnBaI6OD3TjfrFzBxoNBjw",
-          "channelTitle": "Michael Shainblum",
-          "publishedAt": "2026-11-22T17:00:26Z",
-          "thumbnail": "https://i.ytimg.com/vi/fmGqmCZ5SnQ/maxresdefault.jpg",
-          "durationSeconds": 839,
-          "duration": "13:59",
-          "views": 27690,
-          "likes": 1479,
-          "comments": 49,
-          "viewsPerDay": 3886,
-          "score": 124.97,
-          "topics": [
-            "Composition"
-          ],
-          "primaryTopic": "Composition",
-          "url": "https://www.youtube.com/watch?v=fmGqmCZ5SnQ"
         }
       ]
     },
@@ -2011,243 +2005,251 @@
       "description": "Creator workflows for YouTube, social, streaming, thumbnails, storytelling and audience growth.",
       "topics": [
         {
+          "label": "Storytelling",
+          "score": 1654.88,
+          "videoCount": 14
+        },
+        {
           "label": "YouTube workflow",
-          "score": 1390.98,
+          "score": 1450.31,
           "videoCount": 13
         },
         {
-          "label": "Storytelling",
-          "score": 1368.81,
-          "videoCount": 12
-        },
-        {
           "label": "Short-form video",
-          "score": 1300.82,
-          "videoCount": 14
-        },
-        {
-          "label": "Creator tools",
-          "score": 1136.38,
-          "videoCount": 14
-        },
-        {
-          "label": "Social workflow",
-          "score": 1063.2,
-          "videoCount": 11
+          "score": 1406.4,
+          "videoCount": 15
         },
         {
           "label": "Thumbnails",
-          "score": 948.74,
-          "videoCount": 10
+          "score": 1092.95,
+          "videoCount": 12
+        },
+        {
+          "label": "Creator tools",
+          "score": 959.33,
+          "videoCount": 11
+        },
+        {
+          "label": "Social workflow",
+          "score": 492.56,
+          "videoCount": 7
         },
         {
           "label": "Podcasting",
-          "score": 242.39,
-          "videoCount": 3
+          "score": 454.04,
+          "videoCount": 5
+        },
+        {
+          "label": "Streaming",
+          "score": 94.25,
+          "videoCount": 1
         }
       ],
       "videos": [
         {
-          "videoId": "GrFez9F0TF4",
-          "title": "How To Make VIRAL Animated Shorts Using Claude Code (Full Workflow)",
-          "channelId": "UCh13OyDSm-Kb8ij3yZArtFg",
-          "channelTitle": "Higgsfield AI",
-          "publishedAt": "2026-11-27T09:55:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/GrFez9F0TF4/maxresdefault.jpg",
-          "durationSeconds": 650,
-          "duration": "10:50",
-          "views": 121723,
-          "likes": 2154,
-          "comments": 62,
-          "viewsPerDay": 50278,
-          "score": 173.47,
+          "videoId": "7KaIsqPjhF8",
+          "title": "Long AI Video Kaise Banaye? 1 Click Mein 10 Minute Ka Video😱 | AI Automation 2026",
+          "channelId": "UCCZFE8t-7VXHUBwBY9R9fww",
+          "channelTitle": "Invisible Gyan",
+          "publishedAt": "2026-12-04T06:00:06Z",
+          "thumbnail": "https://i.ytimg.com/vi/7KaIsqPjhF8/maxresdefault.jpg",
+          "durationSeconds": 1265,
+          "duration": "21:05",
+          "views": 93395,
+          "likes": 1763,
+          "comments": 174,
+          "viewsPerDay": 36168,
+          "score": 169.35,
+          "topics": [
+            "Storytelling"
+          ],
+          "primaryTopic": "Storytelling",
+          "url": "https://www.youtube.com/watch?v=7KaIsqPjhF8"
+        },
+        {
+          "videoId": "23J174s8Kyo",
+          "title": "How to Make 2d Animation Shorts Using Ai | ai se video kaise banaye | ai video kaise banaye",
+          "channelId": "UCSYbjDgZx0au48cvI6RUSAg",
+          "channelTitle": "Arvind zone",
+          "publishedAt": "2026-12-04T07:02:48Z",
+          "thumbnail": "https://i.ytimg.com/vi/23J174s8Kyo/maxresdefault.jpg",
+          "durationSeconds": 598,
+          "duration": "9:58",
+          "views": 87259,
+          "likes": 989,
+          "comments": 152,
+          "viewsPerDay": 34372,
+          "score": 165.48,
+          "topics": [
+            "Storytelling"
+          ],
+          "primaryTopic": "Storytelling",
+          "url": "https://www.youtube.com/watch?v=23J174s8Kyo"
+        },
+        {
+          "videoId": "YLvrjBk3nSU",
+          "title": "Dont Waste Money🛑Best Laptop For Content Creators Under 1 Lakh For 2027🔥",
+          "channelId": "UCPq0IxPMRY4z50EWRRah4Iw",
+          "channelTitle": "Techum",
+          "publishedAt": "2026-12-05T12:27:29Z",
+          "thumbnail": "https://i.ytimg.com/vi/YLvrjBk3nSU/maxresdefault.jpg",
+          "durationSeconds": 946,
+          "duration": "15:46",
+          "views": 14882,
+          "likes": 132,
+          "comments": 30,
+          "viewsPerDay": 11332,
+          "score": 152.9,
+          "topics": [
+            "Thumbnails"
+          ],
+          "primaryTopic": "Thumbnails",
+          "url": "https://www.youtube.com/watch?v=YLvrjBk3nSU"
+        },
+        {
+          "videoId": "q_xzWupunSY",
+          "title": "How a Faceless Channel Makes $120/Day (Built in 2 Hours with AI)",
+          "channelId": "UCldnLLYMXEISsAtGEV7UPzQ",
+          "channelTitle": "Sanji Nai-Chien",
+          "publishedAt": "2026-11-30T11:00:30Z",
+          "thumbnail": "https://i.ytimg.com/vi/q_xzWupunSY/maxresdefault.jpg",
+          "durationSeconds": 920,
+          "duration": "15:20",
+          "views": 135954,
+          "likes": 2582,
+          "comments": 113,
+          "viewsPerDay": 21331,
+          "score": 150.63,
+          "topics": [
+            "YouTube workflow",
+            "Creator tools",
+            "Storytelling"
+          ],
+          "primaryTopic": "YouTube workflow",
+          "url": "https://www.youtube.com/watch?v=q_xzWupunSY"
+        },
+        {
+          "videoId": "hZoOGi-9HCE",
+          "title": "The Real Reason AI Channels Get Rejected (It's Not AI)",
+          "channelId": "UC50i0desIu8UvQCtZSVgoEA",
+          "channelTitle": "Aftab Khan",
+          "publishedAt": "2026-11-30T11:43:26Z",
+          "thumbnail": "https://i.ytimg.com/vi/hZoOGi-9HCE/maxresdefault.jpg",
+          "durationSeconds": 848,
+          "duration": "14:08",
+          "views": 180062,
+          "likes": 2782,
+          "comments": 143,
+          "viewsPerDay": 28384,
+          "score": 147.64,
+          "topics": [
+            "YouTube workflow",
+            "Storytelling"
+          ],
+          "primaryTopic": "YouTube workflow",
+          "url": "https://www.youtube.com/watch?v=hZoOGi-9HCE"
+        },
+        {
+          "videoId": "whfwD5gySrQ",
+          "title": "I Made Viral Documentary Using Gemini 4 Neon | Free Process | Op Ai",
+          "channelId": "UCEKyOqB9ym_VtJ3Z9xNy_Vw",
+          "channelTitle": "Op Ai",
+          "publishedAt": "2026-12-05T10:30:02Z",
+          "thumbnail": "https://i.ytimg.com/vi/whfwD5gySrQ/maxresdefault.jpg",
+          "durationSeconds": 484,
+          "duration": "8:04",
+          "views": 3492,
+          "likes": 119,
+          "comments": 54,
+          "viewsPerDay": 2504,
+          "score": 146.42,
           "topics": [
             "YouTube workflow"
           ],
           "primaryTopic": "YouTube workflow",
-          "url": "https://www.youtube.com/watch?v=GrFez9F0TF4"
+          "url": "https://www.youtube.com/watch?v=whfwD5gySrQ"
         },
         {
-          "videoId": "4VTEst1DyB4",
-          "title": "One Product. One AI Tool. An Entire Ad Campaign.",
-          "channelId": "UC3ExcffGrqA2maOCWWeR7LQ",
-          "channelTitle": "Jelly AI",
-          "publishedAt": "2026-11-28T17:40:47Z",
-          "thumbnail": "https://i.ytimg.com/vi/4VTEst1DyB4/maxresdefault.jpg",
-          "durationSeconds": 415,
-          "duration": "6:55",
-          "views": 7249,
-          "likes": 231,
-          "comments": 1,
-          "viewsPerDay": 6602,
-          "score": 153.73,
-          "topics": [
-            "Social workflow"
-          ],
-          "primaryTopic": "Social workflow",
-          "url": "https://www.youtube.com/watch?v=4VTEst1DyB4"
-        },
-        {
-          "videoId": "hrWbPu2_Tcc",
-          "title": "GILA! Bikin Video AI 99 Gaya Berbeda Pakai 1 Skill Gratis Ini - Tutorial Animasi Claude Gratis",
-          "channelId": "UCzVOqSAF6NfaOTBnP7JX9dg",
-          "channelTitle": "Ridwan Tamami",
-          "publishedAt": "2026-11-25T01:10:13Z",
-          "thumbnail": "https://i.ytimg.com/vi/hrWbPu2_Tcc/maxresdefault.jpg",
-          "durationSeconds": 930,
-          "duration": "15:30",
-          "views": 100383,
-          "likes": 1921,
-          "comments": 268,
-          "viewsPerDay": 20975,
-          "score": 149.98,
-          "topics": [
-            "Storytelling"
-          ],
-          "primaryTopic": "Storytelling",
-          "url": "https://www.youtube.com/watch?v=hrWbPu2_Tcc"
-        },
-        {
-          "videoId": "6L0DA-4LGxI",
-          "title": "Pro Thumbnail Designers Forced to Use Canva for 1 Hour",
-          "channelId": "UCiiAEflhfcYaUn52m-f7R9Q",
-          "channelTitle": "Thumbnail Bros",
-          "publishedAt": "2026-11-25T16:00:06Z",
-          "thumbnail": "https://i.ytimg.com/vi/6L0DA-4LGxI/maxresdefault.jpg",
-          "durationSeconds": 1266,
-          "duration": "21:06",
-          "views": 59752,
-          "likes": 806,
-          "comments": 211,
-          "viewsPerDay": 14336,
-          "score": 146.59,
+          "videoId": "IxRCmJgfoGY",
+          "title": "Create Professional YouTube Thumbnails With AI – No Design Skills Needed!",
+          "channelId": "UCTwcmMxNULyQfN_dO4IHmLA",
+          "channelTitle": "Certifiedking",
+          "publishedAt": "2026-12-05T23:27:57Z",
+          "thumbnail": "https://i.ytimg.com/vi/IxRCmJgfoGY/maxresdefault.jpg",
+          "durationSeconds": 265,
+          "duration": "4:25",
+          "views": 1938,
+          "likes": 142,
+          "comments": 14,
+          "viewsPerDay": 2268,
+          "score": 146.12,
           "topics": [
             "Thumbnails"
           ],
           "primaryTopic": "Thumbnails",
-          "url": "https://www.youtube.com/watch?v=6L0DA-4LGxI"
+          "url": "https://www.youtube.com/watch?v=IxRCmJgfoGY"
         },
         {
-          "videoId": "xOO3VxAC-3M",
-          "title": "How To Create Professional USA Finance Animated Videos With Zero Skills | ai se video kaise banaye 🤑",
-          "channelId": "UCB6A_Djf0eSgl20jVhzCwPg",
-          "channelTitle": "Angrow",
-          "publishedAt": "2026-11-24T12:30:25Z",
-          "thumbnail": "https://i.ytimg.com/vi/xOO3VxAC-3M/maxresdefault.jpg",
-          "durationSeconds": 516,
-          "duration": "8:36",
-          "views": 63191,
-          "likes": 1978,
-          "comments": 120,
-          "viewsPerDay": 11893,
-          "score": 143.43,
+          "videoId": "XdKJxgvN-yI",
+          "title": "Learn Claude Video Editing in 20 Minutes (Beginner to Pro)",
+          "channelId": "UClXAalunTPaX1YV185DWUeg",
+          "channelTitle": "Vaibhav Sisinty",
+          "publishedAt": "2026-11-29T15:26:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/XdKJxgvN-yI/maxresdefault.jpg",
+          "durationSeconds": 1243,
+          "duration": "20:43",
+          "views": 166602,
+          "likes": 2145,
+          "comments": 101,
+          "viewsPerDay": 23174,
+          "score": 133.31,
           "topics": [
-            "Storytelling"
-          ],
-          "primaryTopic": "Storytelling",
-          "url": "https://www.youtube.com/watch?v=xOO3VxAC-3M"
-        },
-        {
-          "videoId": "G9zfigvpYmA",
-          "title": "सिर्फ 1 Video से 4 लाख💰 USA Long Ai Video Kaise Banaye | ai video kaise banaye | usa ai history ",
-          "channelId": "UCZDCqcWZVNyvTSsoc-chKJg",
-          "channelTitle": "Spreading Gyan",
-          "publishedAt": "2026-11-24T04:01:44Z",
-          "thumbnail": "https://i.ytimg.com/vi/G9zfigvpYmA/maxresdefault.jpg",
-          "durationSeconds": 1026,
-          "duration": "17:06",
-          "views": 109251,
-          "likes": 1952,
-          "comments": 239,
-          "viewsPerDay": 19279,
-          "score": 142.9,
-          "topics": [
-            "Storytelling"
-          ],
-          "primaryTopic": "Storytelling",
-          "url": "https://www.youtube.com/watch?v=G9zfigvpYmA"
-        },
-        {
-          "videoId": "VDTOoLYRCLY",
-          "title": "Google Flow छोड़ो! 😱 ये FREE AI Tool Unlimited Long Video बनाता है | image to video ai free 🔥",
-          "channelId": "UCOEs9Tr-cPBVNOV0i3Oxt4A",
-          "channelTitle": "Tech Aakash Help",
-          "publishedAt": "2026-11-24T04:00:26Z",
-          "thumbnail": "https://i.ytimg.com/vi/VDTOoLYRCLY/maxresdefault.jpg",
-          "durationSeconds": 1017,
-          "duration": "16:57",
-          "views": 79650,
-          "likes": 1127,
-          "comments": 237,
-          "viewsPerDay": 14053,
-          "score": 137.93,
-          "topics": [
-            "Creator tools"
-          ],
-          "primaryTopic": "Creator tools",
-          "url": "https://www.youtube.com/watch?v=VDTOoLYRCLY"
-        },
-        {
-          "videoId": "3mvBgkrmjL0",
-          "title": "How I Edit My YouTube Videos Using Claude Code (Full Workflow)",
-          "channelId": "UC92wrjPVe_rNJ_Y4H8YRSMQ",
-          "channelTitle": "Shivanjali",
-          "publishedAt": "2026-11-24T13:30:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/3mvBgkrmjL0/maxresdefault.jpg",
-          "durationSeconds": 501,
-          "duration": "8:21",
-          "views": 32477,
-          "likes": 566,
-          "comments": 53,
-          "viewsPerDay": 6160,
-          "score": 134.52,
-          "topics": [
-            "YouTube workflow",
             "Short-form video"
           ],
-          "primaryTopic": "YouTube workflow",
-          "url": "https://www.youtube.com/watch?v=3mvBgkrmjL0"
+          "primaryTopic": "Short-form video",
+          "url": "https://www.youtube.com/watch?v=XdKJxgvN-yI"
         },
         {
-          "videoId": "LANlzxJmW6I",
-          "title": "VIDEO डालते टाइम ये Setting ON करो | How to viral video on youtube | How to upload video youtube",
-          "channelId": "UCupP-eshlH7rLssXLqk_Fcw",
-          "channelTitle": "Creator Search 2.0",
-          "publishedAt": "2026-11-23T06:13:54Z",
-          "thumbnail": "https://i.ytimg.com/vi/LANlzxJmW6I/maxresdefault.jpg",
-          "durationSeconds": 574,
-          "duration": "9:34",
-          "views": 133794,
-          "likes": 1122,
-          "comments": 186,
-          "viewsPerDay": 20349,
-          "score": 134.24,
+          "videoId": "XLAmKs4EvxQ",
+          "title": "Gemini 4 Neon Made My FULL Documentary! 🤯 No Editing, 100% FREE",
+          "channelId": "UCPLTXEqO_SibQoOQbUdtNYw",
+          "channelTitle": "Tech Israil",
+          "publishedAt": "2026-12-04T02:20:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/XLAmKs4EvxQ/maxresdefault.jpg",
+          "durationSeconds": 578,
+          "duration": "9:38",
+          "views": 9194,
+          "likes": 165,
+          "comments": 15,
+          "viewsPerDay": 3362,
+          "score": 132.74,
           "topics": [
-            "Thumbnails"
+            "YouTube workflow"
           ],
-          "primaryTopic": "Thumbnails",
-          "url": "https://www.youtube.com/watch?v=LANlzxJmW6I"
+          "primaryTopic": "YouTube workflow",
+          "url": "https://www.youtube.com/watch?v=XLAmKs4EvxQ"
         },
         {
-          "videoId": "kxLjzcfGJoQ",
-          "title": "🔥Make 2D Animation Videos FREE with CLAUDE AI✅FULL WORKFLOW🔥AI se Animation VIDEO Kaise Banaye FREE",
-          "channelId": "UC4zyMdFPl2uOPQLfY2p3xrQ",
-          "channelTitle": "Learn AI with Ritika",
-          "publishedAt": "2026-11-22T08:59:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/kxLjzcfGJoQ/maxresdefault.jpg",
-          "durationSeconds": 420,
-          "duration": "7:00",
-          "views": 119757,
-          "likes": 1395,
-          "comments": 351,
-          "viewsPerDay": 16053,
-          "score": 133.59,
+          "videoId": "tHhlKXpJEHE",
+          "title": "I Fully Automated My Video Editing With Claude (Full Guide)",
+          "channelId": "UC3KK7ENB_ierAXvrxVNnbZQ",
+          "channelTitle": "Ben AI",
+          "publishedAt": "2026-11-29T13:12:20Z",
+          "thumbnail": "https://i.ytimg.com/vi/tHhlKXpJEHE/maxresdefault.jpg",
+          "durationSeconds": 952,
+          "duration": "15:52",
+          "views": 73559,
+          "likes": 837,
+          "comments": 36,
+          "viewsPerDay": 10101,
+          "score": 131.79,
           "topics": [
             "YouTube workflow",
-            "Storytelling"
+            "Short-form video",
+            "Podcasting"
           ],
           "primaryTopic": "YouTube workflow",
-          "url": "https://www.youtube.com/watch?v=kxLjzcfGJoQ"
+          "url": "https://www.youtube.com/watch?v=tHhlKXpJEHE"
         }
       ]
     },
@@ -2258,235 +2260,235 @@
       "topics": [
         {
           "label": "FreeCAD",
-          "score": 1014.63,
-          "videoCount": 12
-        },
-        {
-          "label": "3D printing",
-          "score": 711.01,
-          "videoCount": 9
-        },
-        {
-          "label": "CAD",
-          "score": 696.98,
-          "videoCount": 8
-        },
-        {
-          "label": "Functional prints",
-          "score": 555.6,
-          "videoCount": 6
+          "score": 1266.12,
+          "videoCount": 13
         },
         {
           "label": "Bambu Lab",
-          "score": 522.76,
-          "videoCount": 4
+          "score": 1180.73,
+          "videoCount": 13
+        },
+        {
+          "label": "CAD",
+          "score": 829.17,
+          "videoCount": 9
+        },
+        {
+          "label": "3D printing",
+          "score": 694.37,
+          "videoCount": 7
+        },
+        {
+          "label": "Functional prints",
+          "score": 629.07,
+          "videoCount": 7
         },
         {
           "label": "Print finishing",
-          "score": 150.74,
-          "videoCount": 2
+          "score": 175.11,
+          "videoCount": 3
         }
       ],
       "videos": [
         {
-          "videoId": "ZFP_cWbhcwA",
-          "title": "FreeCAD 26.3 has Changed the Polyline Tool… Here’s What’s Different",
-          "channelId": "UCUWhaOxsRk_5oPPq00_Y7Dw",
-          "channelTitle": "MangoJelly Solutions for FreeCAD",
-          "publishedAt": "2026-11-28T11:06:54Z",
-          "thumbnail": "https://i.ytimg.com/vi/ZFP_cWbhcwA/sddefault.jpg",
-          "durationSeconds": 228,
-          "duration": "3:48",
-          "views": 20833,
-          "likes": 818,
-          "comments": 48,
-          "viewsPerDay": 15190,
-          "score": 171.21,
+          "videoId": "XMDhQM24Y90",
+          "title": "FreeCAD 26.3 is Finally OUT - It's MASSIVE! (Major updates you probably missed)",
+          "channelId": "UC_C4cvvObxHSAX-mEGjtP2w",
+          "channelTitle": "Deltahedra",
+          "publishedAt": "2026-12-03T16:56:05Z",
+          "thumbnail": "https://i.ytimg.com/vi/XMDhQM24Y90/maxresdefault.jpg",
+          "durationSeconds": 649,
+          "duration": "10:49",
+          "views": 217323,
+          "likes": 5613,
+          "comments": 442,
+          "viewsPerDay": 69505,
+          "score": 178.98,
           "topics": [
             "FreeCAD"
           ],
           "primaryTopic": "FreeCAD",
-          "url": "https://www.youtube.com/watch?v=ZFP_cWbhcwA"
+          "url": "https://www.youtube.com/watch?v=XMDhQM24Y90"
         },
         {
-          "videoId": "b2LPq4w-Yz4",
-          "title": "There's a catch, but who gives a **** Bambu P3C Review",
-          "channelId": "UC_9Jsf3SP8aMJgn0xv5jHjA",
-          "channelTitle": "FauxHammer",
-          "publishedAt": "2026-11-24T14:00:21Z",
-          "thumbnail": "https://i.ytimg.com/vi/b2LPq4w-Yz4/maxresdefault.jpg",
-          "durationSeconds": 1725,
-          "duration": "28:45",
-          "views": 511708,
-          "likes": 5025,
-          "comments": 2345,
-          "viewsPerDay": 97448,
-          "score": 165.71,
+          "videoId": "lTi3ojVeWUk",
+          "title": "FreeCAD 26.3 FINALLY Released! What's New in the Latest Version?",
+          "channelId": "UCUWhaOxsRk_5oPPq00_Y7Dw",
+          "channelTitle": "MangoJelly Solutions for FreeCAD",
+          "publishedAt": "2026-12-03T18:46:47Z",
+          "thumbnail": "https://i.ytimg.com/vi/lTi3ojVeWUk/sddefault.jpg",
+          "durationSeconds": 506,
+          "duration": "8:26",
+          "views": 67745,
+          "likes": 1468,
+          "comments": 75,
+          "viewsPerDay": 22212,
+          "score": 160.2,
           "topics": [
-            "Bambu Lab"
+            "FreeCAD"
           ],
-          "primaryTopic": "Bambu Lab",
-          "url": "https://www.youtube.com/watch?v=b2LPq4w-Yz4"
+          "primaryTopic": "FreeCAD",
+          "url": "https://www.youtube.com/watch?v=lTi3ojVeWUk"
         },
         {
-          "videoId": "_JglpJQn95Q",
-          "title": "Bambu Lab P3C Review: Half the Price, Almost as Good!",
-          "channelId": "UCiczXOhGpvoQGhOL16EZiTg",
-          "channelTitle": "CNC Kitchen",
-          "publishedAt": "2026-11-24T14:00:03Z",
-          "thumbnail": "https://i.ytimg.com/vi/_JglpJQn95Q/maxresdefault.jpg",
-          "durationSeconds": 2075,
-          "duration": "34:35",
-          "views": 461607,
-          "likes": 6342,
-          "comments": 787,
-          "viewsPerDay": 87904,
-          "score": 163.62,
-          "topics": [
-            "Bambu Lab"
-          ],
-          "primaryTopic": "Bambu Lab",
-          "url": "https://www.youtube.com/watch?v=_JglpJQn95Q"
-        },
-        {
-          "videoId": "5YRkuO6r4uo",
-          "title": "Meshy AI Just Got INSANE! 🤯 Meshy N1 + Image to 3D | Full Tutorial",
-          "channelId": "UCRn36PxKbIOceMCV6U8QtLw",
-          "channelTitle": "Techno Qasim 🌟🌟",
-          "publishedAt": "2026-11-27T03:37:08Z",
-          "thumbnail": "https://i.ytimg.com/vi/5YRkuO6r4uo/maxresdefault.jpg",
-          "durationSeconds": 437,
-          "duration": "7:17",
-          "views": 19303,
-          "likes": 591,
-          "comments": 61,
-          "viewsPerDay": 7192,
-          "score": 150.95,
+          "videoId": "8AgWdRRjZHI",
+          "title": "How to Use Bambu Studio 101: A Beginner’s Crash Course",
+          "channelId": "UCd1Zdm6TJmauksVUqP1F9tw",
+          "channelTitle": "Brad The Dad's 3D Lab",
+          "publishedAt": "2026-12-04T10:58:35Z",
+          "thumbnail": "https://i.ytimg.com/vi/8AgWdRRjZHI/maxresdefault.jpg",
+          "durationSeconds": 1671,
+          "duration": "27:51",
+          "views": 23472,
+          "likes": 500,
+          "comments": 23,
+          "viewsPerDay": 9883,
+          "score": 151.23,
           "topics": [
             "3D printing"
           ],
           "primaryTopic": "3D printing",
-          "url": "https://www.youtube.com/watch?v=5YRkuO6r4uo"
+          "url": "https://www.youtube.com/watch?v=8AgWdRRjZHI"
         },
         {
-          "videoId": "DJN2h4Hkz2k",
-          "title": "Come collegare Claude alla tua stampante 3D ",
-          "channelId": "UCmECmn4-gVLXy8GpajHEoQA",
-          "channelTitle": "Thehandymandad",
-          "publishedAt": "2026-11-26T11:15:10Z",
-          "thumbnail": "https://i.ytimg.com/vi/DJN2h4Hkz2k/maxresdefault.jpg",
-          "durationSeconds": 777,
-          "duration": "12:57",
-          "views": 13359,
-          "likes": 348,
-          "comments": 39,
-          "viewsPerDay": 3969,
-          "score": 136.95,
-          "topics": [
-            "CAD"
-          ],
-          "primaryTopic": "CAD",
-          "url": "https://www.youtube.com/watch?v=DJN2h4Hkz2k"
-        },
-        {
-          "videoId": "sW0kyNcLJPQ",
-          "title": "How I Made an Articulated Action Figure WITHOUT 3D Modeling...",
-          "channelId": "UCFRgx0vPbZBlZkMfsYMrScA",
-          "channelTitle": "I'm Yowawerts",
-          "publishedAt": "2026-11-25T07:00:37Z",
-          "thumbnail": "https://i.ytimg.com/vi/sW0kyNcLJPQ/maxresdefault.jpg",
-          "durationSeconds": 417,
-          "duration": "6:57",
-          "views": 47117,
-          "likes": 84,
-          "comments": 10,
-          "viewsPerDay": 10372,
-          "score": 132.83,
+          "videoId": "_joJeu4ZVMQ",
+          "title": "How good is AI at CAD design? (Part 1 of 6)",
+          "channelId": "UC4OPqfX3clJgmb_K72Pu-kA",
+          "channelTitle": "3D Printer Academy",
+          "publishedAt": "2026-11-29T00:32:52Z",
+          "thumbnail": "https://i.ytimg.com/vi/_joJeu4ZVMQ/maxresdefault.jpg",
+          "durationSeconds": 180,
+          "duration": "3:00",
+          "views": 616389,
+          "likes": 7850,
+          "comments": 156,
+          "viewsPerDay": 78928,
+          "score": 143.89,
           "topics": [
             "Functional prints"
           ],
           "primaryTopic": "Functional prints",
-          "url": "https://www.youtube.com/watch?v=sW0kyNcLJPQ"
+          "url": "https://www.youtube.com/watch?v=_joJeu4ZVMQ"
         },
         {
-          "videoId": "6XyTBrSnO34",
-          "title": "Make Logos Fit ANY Curved Surface. Stop Making Ugly 3D Prints!",
-          "channelId": "UCGVDIp-Bu5MHt-HNmngx-iQ",
-          "channelTitle": "3D Jesus | 3D Printing & Design",
-          "publishedAt": "2026-11-28T11:51:21Z",
-          "thumbnail": "https://i.ytimg.com/vi/6XyTBrSnO34/maxresdefault.jpg",
-          "durationSeconds": 264,
-          "duration": "4:24",
-          "views": 2979,
-          "likes": 41,
-          "comments": 7,
-          "viewsPerDay": 2222,
-          "score": 129.88,
+          "videoId": "QuoxlPXkNDw",
+          "title": "SolidCraft 0.53: Loft mit Leitkurven, Gewinde fürs Drucken, STL zurück in CAD",
+          "channelId": "UC2HphG58ZZXHMUp-6IO8Bjw",
+          "channelTitle": "Der Druckt Schon Wieder",
+          "publishedAt": "2026-12-02T19:24:50Z",
+          "thumbnail": "https://i.ytimg.com/vi/QuoxlPXkNDw/maxresdefault.jpg",
+          "durationSeconds": 1349,
+          "duration": "22:29",
+          "views": 25449,
+          "likes": 570,
+          "comments": 120,
+          "viewsPerDay": 6325,
+          "score": 140.41,
           "topics": [
             "CAD"
           ],
           "primaryTopic": "CAD",
-          "url": "https://www.youtube.com/watch?v=6XyTBrSnO34"
+          "url": "https://www.youtube.com/watch?v=QuoxlPXkNDw"
         },
         {
-          "videoId": "GNGtc7tJla0",
-          "title": "Ich habe Fusion 360 gelöscht.",
-          "channelId": "UC8VMlZ6CVj7g-f3MMUvyCJw",
-          "channelTitle": "Elias baut was",
-          "publishedAt": "2026-11-22T11:00:18Z",
-          "thumbnail": "https://i.ytimg.com/vi/GNGtc7tJla0/maxresdefault.jpg",
-          "durationSeconds": 709,
-          "duration": "11:49",
-          "views": 119482,
-          "likes": 1583,
-          "comments": 236,
-          "viewsPerDay": 16199,
-          "score": 128.94,
+          "videoId": "SK6T8cZuddI",
+          "title": "What's New in FreeCAD 26.3 Core",
+          "channelId": "UCgBktyHZeqF3SkU0SdcxmFA",
+          "channelTitle": "FCB Lounge",
+          "publishedAt": "2026-12-03T19:15:29Z",
+          "thumbnail": "https://i.ytimg.com/vi/SK6T8cZuddI/maxresdefault.jpg",
+          "durationSeconds": 935,
+          "duration": "15:35",
+          "views": 10673,
+          "likes": 220,
+          "comments": 28,
+          "viewsPerDay": 3523,
+          "score": 134.17,
           "topics": [
             "FreeCAD"
           ],
           "primaryTopic": "FreeCAD",
-          "url": "https://www.youtube.com/watch?v=GNGtc7tJla0"
+          "url": "https://www.youtube.com/watch?v=SK6T8cZuddI"
         },
         {
-          "videoId": "7GqDlggzP_w",
-          "title": "I wanted to print this FOR SO LONG! - GeminaRaptor | Bambu Lab H3C",
-          "channelId": "UCZM7a7kpied3fwdeODhgd2A",
-          "channelTitle": "Mike's Quest Log",
-          "publishedAt": "2026-11-20T22:31:42Z",
-          "thumbnail": "https://i.ytimg.com/vi/7GqDlggzP_w/maxresdefault.jpg",
-          "durationSeconds": 179,
-          "duration": "2:59",
-          "views": 227952,
-          "likes": 4134,
-          "comments": 100,
-          "viewsPerDay": 25624,
-          "score": 125.8,
+          "videoId": "aWHd0PMBVO0",
+          "title": "Split Any STL File Into Parts in SECONDS! Bambu Lab's NEW FREE Tool #AIMIA @BambuLab #bambulab",
+          "channelId": "UCGVDIp-Bu5MHt-HNmngx-iQ",
+          "channelTitle": "3D Jesus | 3D Printing & Design",
+          "publishedAt": "2026-12-03T13:00:38Z",
+          "thumbnail": "https://i.ytimg.com/vi/aWHd0PMBVO0/maxresdefault.jpg",
+          "durationSeconds": 1033,
+          "duration": "17:13",
+          "views": 12840,
+          "likes": 251,
+          "comments": 23,
+          "viewsPerDay": 3902,
+          "score": 133.39,
           "topics": [
-            "Bambu Lab"
+            "3D printing"
           ],
-          "primaryTopic": "Bambu Lab",
-          "url": "https://www.youtube.com/watch?v=7GqDlggzP_w"
+          "primaryTopic": "3D printing",
+          "url": "https://www.youtube.com/watch?v=aWHd0PMBVO0"
         },
         {
-          "videoId": "88xKgjdRLUw",
-          "title": "¿Se puede construir un BRAZO ROBÓTICO funcional con impresión 3D?",
-          "channelId": "UCzGPJI73d3qcSRF41XM4ewQ",
-          "channelTitle": "Printabot",
-          "publishedAt": "2026-11-23T19:45:31Z",
-          "thumbnail": "https://i.ytimg.com/vi/88xKgjdRLUw/maxresdefault.jpg",
-          "durationSeconds": 1139,
-          "duration": "18:59",
-          "views": 16664,
-          "likes": 454,
-          "comments": 57,
-          "viewsPerDay": 2772,
-          "score": 120.24,
+          "videoId": "WfschDL6rXE",
+          "title": "3 Engineers Get 4 Hours: Whose 3D Print Breaks First?",
+          "channelId": "UCRmLnVaHsSAH0HkXfeoxG6w",
+          "channelTitle": "SolidWorks With Aryan Fallahi",
+          "publishedAt": "2026-12-03T15:01:07Z",
+          "thumbnail": "https://i.ytimg.com/vi/WfschDL6rXE/maxresdefault.jpg",
+          "durationSeconds": 1723,
+          "duration": "28:43",
+          "views": 9959,
+          "likes": 146,
+          "comments": 49,
+          "viewsPerDay": 3106,
+          "score": 131.02,
           "topics": [
-            "Functional prints"
+            "CAD"
           ],
-          "primaryTopic": "Functional prints",
-          "url": "https://www.youtube.com/watch?v=88xKgjdRLUw"
+          "primaryTopic": "CAD",
+          "url": "https://www.youtube.com/watch?v=WfschDL6rXE"
+        },
+        {
+          "videoId": "B_p3DJkl3ZQ",
+          "title": "Parece DIFÍCIL, mas NÃO É! Modelagem 3D no SOLIDCRAFT Passo a Passo",
+          "channelId": "UCoC5KCQUi_-pwkErqV3LbsQ",
+          "channelTitle": "ZTECH ACADEMY",
+          "publishedAt": "2026-12-04T21:30:25Z",
+          "thumbnail": "https://i.ytimg.com/vi/B_p3DJkl3ZQ/maxresdefault.jpg",
+          "durationSeconds": 1063,
+          "duration": "17:43",
+          "views": 2309,
+          "likes": 70,
+          "comments": 2,
+          "viewsPerDay": 1193,
+          "score": 124.74,
+          "topics": [
+            "CAD"
+          ],
+          "primaryTopic": "CAD",
+          "url": "https://www.youtube.com/watch?v=B_p3DJkl3ZQ"
+        },
+        {
+          "videoId": "zL3yjwEGth8",
+          "title": "FreeCAD 26.3 released: Assembly Workbench Explaneid #1",
+          "channelId": "UC9gcwed3OdcN0SNLI-QuCdw",
+          "channelTitle": "OffsetCAD",
+          "publishedAt": "2026-12-03T13:55:39Z",
+          "thumbnail": "https://i.ytimg.com/vi/zL3yjwEGth8/maxresdefault.jpg",
+          "durationSeconds": 1250,
+          "duration": "20:50",
+          "views": 7224,
+          "likes": 122,
+          "comments": 10,
+          "viewsPerDay": 2221,
+          "score": 123.94,
+          "topics": [
+            "FreeCAD"
+          ],
+          "primaryTopic": "FreeCAD",
+          "url": "https://www.youtube.com/watch?v=zL3yjwEGth8"
         }
       ]
     }
