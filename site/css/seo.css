@@ -50,3 +50,44 @@
 .seo-card h3 a:hover{color:var(--accent-ink)}
 .link-cloud a{transition:border-color var(--fast) var(--ease),color var(--fast) var(--ease)}
 @media (prefers-reduced-motion: reduce){.seo-card:hover{transform:none}}
+
+
+/* 2026-12 AI-discovery pass (tools/build-discovery.mjs).
+   Category pages now carry every card in the HTML; the extra ones are
+   folded behind one button for visitors with JS. .seo-card sets display,
+   so [hidden] needs restating. */
+.seo-card[hidden],.seo-more[hidden]{display:none}
+.seo-more-wrap{display:flex;justify-content:center;margin-top:24px}
+.seo-more{font:700 14px Archivo,system-ui,sans-serif;color:var(--ink);cursor:pointer;border-color:var(--line-control)}
+.seo-more:hover{border-color:var(--orange);color:var(--accent-ink)}
+
+/* Topic pages: grouped comparison tables built from the database. */
+.topic-jump{margin-top:30px}
+.topic-jump a span{margin-left:4px;color:var(--ink-3);font-variant-numeric:tabular-nums}
+.topic-intro{margin-top:0;margin-bottom:10px}
+.topic-table-wrap{background:var(--surface);border:1px solid var(--line);border-radius:16px;padding:4px 20px;overflow-x:auto}
+.topic-table{width:100%;border-collapse:collapse;font-size:14px;line-height:1.5}
+.topic-table th,.topic-table td{padding:14px 12px 14px 0;border-bottom:1px solid var(--line);text-align:left;vertical-align:top}
+.topic-table thead th{font-size:12px;font-weight:600;color:var(--ink-3);border-bottom-color:var(--line-strong);padding-top:16px;padding-bottom:12px;white-space:nowrap}
+.topic-table tbody tr:last-child>*{border-bottom:0}
+.topic-table tbody th{width:28%;min-width:210px;font-weight:700;color:var(--ink)}
+.topic-table td{color:var(--ink-2)}
+.topic-table td:nth-child(3),.topic-table td:nth-child(4){white-space:nowrap}
+.topic-name{display:flex;align-items:center;gap:10px}
+.topic-name img{flex:0 0 30px;width:30px;height:30px;padding:5px;border:1px solid var(--line);border-radius:9px;background:var(--surface-sunk);object-fit:contain;filter:var(--logo-tint)}
+.topic-name a{text-decoration:none}
+.topic-name a:hover{color:var(--accent-ink);text-decoration:underline;text-underline-offset:3px}
+.topic-flag{display:inline-block;margin:7px 6px 0 40px;padding:2px 9px;border-radius:999px;background:var(--surface-sunk);color:var(--ink-2);font-size:12px;font-weight:600}
+.topic-flag+.topic-flag{margin-left:0}
+.topic-notes a,.seo-note a{color:var(--accent-ink);font-weight:600}
+@media(max-width:760px){
+  .topic-table-wrap{padding:2px 16px}
+  .topic-table thead{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
+  .topic-table,.topic-table tbody,.topic-table tr,.topic-table th,.topic-table td{display:block;width:100%}
+  .topic-table tr{padding:16px 0;border-bottom:1px solid var(--line)}
+  .topic-table tbody tr:last-child{border-bottom:0}
+  .topic-table th,.topic-table td{padding:3px 0;border:0;min-width:0;white-space:normal!important}
+  .topic-table tbody th{width:100%;margin-bottom:4px}
+  .topic-table td[data-label]::before{content:attr(data-label) ": ";font-weight:600;color:var(--ink-3)}
+  .topic-table td[data-label="What it is"]::before,.topic-table td[data-label="What it covers"]::before{content:none}
+}

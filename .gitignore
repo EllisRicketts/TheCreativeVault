@@ -33,3 +33,6 @@ $RECYCLE.BIN/
 *.log
 /_local/
 /_scratch/
+
+# --- Link-check reports (regenerate with: cd site && npm run check-links) ---
+/docs/link-check/

@@ -81,7 +81,8 @@ const vaultResourceSchema = {
     "industryStandard",
     "openSource",
     "verified",
-    "lastReviewed"
+    "lastReviewed",
+    "verifiedOn"
   ],
 
   discovery: [
@@ -194,6 +195,9 @@ function upgradeResource(resource) {
     openSource: resource.openSource ?? false,
     verified: resource.verified ?? true,
     lastReviewed: resource.lastReviewed || "2026-07-08",
+    /* Optional, set by hand in the source JSON when a person has checked the
+       link (YYYY-MM-DD). Never defaulted: no date means "not recorded". */
+    verifiedOn: /^\d{4}-\d{2}-\d{2}$/.test(resource.verifiedOn || "") ? resource.verifiedOn : "",
 
     alternatives: resource.alternatives || [],
     competitors: resource.competitors || [],

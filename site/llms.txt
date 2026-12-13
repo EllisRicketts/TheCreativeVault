@@ -1,0 +1,82 @@
+# The Creative Vault
+
+> A hand-curated directory of 2,268 creative resources — software, assets, marketplaces, grants, learning and AI tools — for artists, designers, photographers, filmmakers, musicians and game developers. Curated by Ellis Ricketts (https://www.ellisricketts.com/). Each record lists a pricing model (free, freemium, paid or subscription), platforms and categories, and links to the provider's own site.
+
+Generated from the site's resource database; content last changed 2026-12-12. Pricing, licences and availability change; the provider's own site is authoritative.
+
+## Quick lists (every matching record, compared side by side)
+
+- [Free graphic design software: Photoshop and Illustrator alternatives](https://www.thecreativevault.co/guides/free-graphic-design-software/): 20 entries. Free image editors, painting apps and vector tools from The Creative Vault — Photoshop and Illustrator alternatives with pricing and platforms side by side.
+- [Free 3D modeling software and 3D tools](https://www.thecreativevault.co/guides/free-3d-modeling-software/): 16 entries. Free 3D modeling, sculpting, CAD, photogrammetry and 3D printing software from The Creative Vault, with platforms and open-source status side by side.
+- [Free music production software](https://www.thecreativevault.co/guides/free-music-production-software/): 11 entries. Free DAWs, audio editors and instrument plugins from The Creative Vault, with platforms and open-source status listed side by side.
+- [Where to find free fonts](https://www.thecreativevault.co/guides/free-fonts/): 14 entries. Free font libraries, open-source type foundries and font tools listed in The Creative Vault, with notes on checking each font's licence.
+- [Free game engines and frameworks](https://www.thecreativevault.co/guides/free-game-engines/): 34 entries. Free game engines and code frameworks for 2D, 3D and browser games from The Creative Vault, with platforms and open-source status side by side.
+- [Free textures, materials and game assets](https://www.thecreativevault.co/guides/free-textures-and-game-assets/): 15 entries. Free texture, PBR material, HDRI and game-art libraries from The Creative Vault, for 3D artists and game developers.
+- [Free stock photo sites](https://www.thecreativevault.co/guides/free-stock-photos/): 22 entries. Free stock photo and image libraries listed in The Creative Vault, including collections focused on representation, with notes on licences.
+- [Grants and funding for Canadian artists](https://www.thecreativevault.co/guides/grants-for-canadian-artists/): 76 entries. Canadian arts councils, funds, residencies and awards listed in The Creative Vault — national, provincial, territorial and municipal funders for visual artists, musicians, writers and filmmakers.
+
+## Categories (every record in the category is listed on the page)
+
+- [Game development tools, engines, assets and learning resources](https://www.thecreativevault.co/categories/game-dev/): 393 resources
+- [Photography tools, editors, stock resources and image utilities](https://www.thecreativevault.co/categories/photo/): 244 resources
+- [Digital art tools and resources for illustrators, designers and visual creators](https://www.thecreativevault.co/categories/digital-art/): 209 resources
+- [Grants, funding and opportunities for artists and creators](https://www.thecreativevault.co/categories/grants/): 202 resources
+- [Creative learning platforms, tutorials and courses](https://www.thecreativevault.co/categories/learning/): 202 resources
+- [Creative marketplaces for assets, services and digital products](https://www.thecreativevault.co/categories/marketplaces/): 201 resources
+- [AI tools for artists, designers and creative professionals](https://www.thecreativevault.co/categories/ai-tools/): 133 resources
+- [Freelancing tools, job resources and platforms for creatives](https://www.thecreativevault.co/categories/freelancing/): 97 resources
+- [Video editing, motion and creator tools](https://www.thecreativevault.co/categories/video/): 62 resources
+- [3D modeling, CAD, rendering and 3D creation tools](https://www.thecreativevault.co/categories/3d-cad/): 50 resources
+- [Business tools for freelancers, artists and creative teams](https://www.thecreativevault.co/categories/business/): 49 resources
+- [Audio, podcast, sound design and voice tools](https://www.thecreativevault.co/categories/audio/): 32 resources
+- [Content creation tools for social, publishing and digital media](https://www.thecreativevault.co/categories/content-creation/): 29 resources
+- [Web design, development, hosting and no-code tools](https://www.thecreativevault.co/categories/web-dev/): 23 resources
+- [Creative assets, templates, textures, icons and downloadable resources](https://www.thecreativevault.co/categories/assets/): 19 resources
+- [Music production, distribution and artist resources](https://www.thecreativevault.co/categories/music/): 18 resources
+- [Animation tools for 2D, character and motion workflows](https://www.thecreativevault.co/categories/animation/): 16 resources
+- [3D printing models, slicers and maker resources](https://www.thecreativevault.co/categories/3d-printing/): 11 resources
+
+## Guides
+
+- [3D tools for modeling, rendering and making](https://www.thecreativevault.co/guides/3d-tools/): Explore 3D modeling, CAD, rendering, sculpting, game-development and 3D-printing resources.
+- [AI tools built for creative work](https://www.thecreativevault.co/guides/ai-tools-for-creators/): Explore AI image, video, writing, voice, music, coding and automation tools for creators.
+- [Creative software for almost every workflow](https://www.thecreativevault.co/guides/creative-software/): Browse creative software for design, art, video, audio, 3D, photography, development and content creation.
+- [Fonts and typography resources for designers](https://www.thecreativevault.co/guides/font-typography-resources/): Find font libraries, typography tools, type references and design resources for creative projects.
+- [Free creative tools worth knowing](https://www.thecreativevault.co/guides/free-creative-tools/): Discover free creative software, resources and platforms for artists, designers, filmmakers, developers and makers.
+- [Game development tools and resources](https://www.thecreativevault.co/guides/game-development-resources/): Find game engines, coding tools, assets, art resources, learning platforms and production utilities for game creators.
+- [Graphic design resources in one place](https://www.thecreativevault.co/guides/graphic-design-resources/): A curated collection of design software, assets, typography, mockups, icons, image tools and learning resources.
+- [Mockups, templates and production-ready creative assets](https://www.thecreativevault.co/guides/mockups-templates-assets/): Discover mockup libraries, templates, textures, icons and downloadable assets for design and content production.
+- [Photography resources for shooting, editing and sourcing images](https://www.thecreativevault.co/guides/photography-resources/): Browse photo editors, RAW tools, stock photography, restoration resources and image utilities.
+- [Public domain resources for creative work](https://www.thecreativevault.co/guides/public-domain-resources/): Find public-domain archives, image libraries, historical collections and reusable source material for creative projects.
+
+## Comparisons
+
+- [All comparisons](https://www.thecreativevault.co/comparisons/)
+- [](https://www.thecreativevault.co/comparisons/ableton-live-vs-fl-studio/): Ableton Live is exceptional for clip-based experimentation, performance and sound manipulation. FL Studio is especially compelling for beat-making, pattern
+- [](https://www.thecreativevault.co/comparisons/blender-vs-cinema-4d/): Blender is the stronger all-around value and open-source choice. Cinema 4D remains compelling for motion-design workflows and teams already invested in Max
+- [](https://www.thecreativevault.co/comparisons/blender-vs-maya/): Blender delivers an extraordinary open-source all-in-one 3D toolkit. Maya remains deeply relevant in established animation, VFX and studio pipelines where 
+- [](https://www.thecreativevault.co/comparisons/blender-vs-zbrush/): Blender is the broader 3D creation package. ZBrush is the specialist choice when high-density digital sculpting, character detail and sculpt-centric workfl
+- [](https://www.thecreativevault.co/comparisons/canva-vs-adobe-express/): Canva remains exceptionally approachable for fast template-driven content. Adobe Express is especially useful for creators already connected to Adobe asset
+- [](https://www.thecreativevault.co/comparisons/chatgpt-vs-claude/): ChatGPT is a broad creative and multimodal workspace with a large tool surface. Claude is especially attractive for long-form writing, reasoning and docume
+- [](https://www.thecreativevault.co/comparisons/davinci-resolve-vs-final-cut-pro/): DaVinci Resolve is the stronger all-in-one finishing environment across edit, color, VFX and audio. Final Cut Pro is an excellent choice for Mac editors wh
+- [](https://www.thecreativevault.co/comparisons/figma-vs-canva/): Figma is built around collaborative interface and product design. Canva is built around approachable template-driven content creation. They overlap at the 
+- [](https://www.thecreativevault.co/comparisons/figma-vs-penpot/): Figma is the safer choice for mature collaborative product-design workflows and ecosystem depth. Penpot is compelling for teams that prioritize open-source
+- [](https://www.thecreativevault.co/comparisons/godot-vs-unity/): Godot is a standout open-source choice for independent developers and lightweight pipelines. Unity offers a much larger commercial ecosystem, marketplace a
+- [](https://www.thecreativevault.co/comparisons/logic-pro-vs-ableton-live/): Logic Pro is a remarkably complete Mac production studio for recording, songwriting, mixing and built-in instruments. Ableton Live stands out for nonlinear
+- [](https://www.thecreativevault.co/comparisons/midjourney-vs-leonardo-ai/): Midjourney is a strong choice for fast, highly polished visual ideation. Leonardo AI is attractive when creators want a broader production-oriented toolkit
+- [](https://www.thecreativevault.co/comparisons/photoshop-vs-affinity-photo/): Choose Photoshop for the deepest professional ecosystem, collaboration compatibility and Adobe-integrated workflows. Choose Affinity Photo when you want a 
+- [](https://www.thecreativevault.co/comparisons/premiere-pro-vs-davinci-resolve/): Premiere Pro is the natural fit for Adobe-centered editorial pipelines. DaVinci Resolve is the stronger all-in-one value for editing, color, VFX and audio 
+- [](https://www.thecreativevault.co/comparisons/premiere-pro-vs-final-cut-pro/): Premiere Pro is the better fit for teams built around After Effects, Photoshop and Creative Cloud. Final Cut Pro is compelling for individual Mac editors w
+- [](https://www.thecreativevault.co/comparisons/pro-tools-vs-ableton-live/): Pro Tools is better aligned with traditional recording, editing, mixing and professional studio interchange. Ableton Live is better aligned with electronic
+- [](https://www.thecreativevault.co/comparisons/pro-tools-vs-logic-pro/): Choose Pro Tools when commercial-studio compatibility, recording, editing and post-production interchange are central. Choose Logic Pro when you work on Ma
+- [](https://www.thecreativevault.co/comparisons/reaper-vs-pro-tools/): REAPER is exceptionally flexible and cost-efficient. Pro Tools remains deeply embedded in professional recording, post-production and studio interchange wo
+- [](https://www.thecreativevault.co/comparisons/unity-vs-unreal-engine/): Unity remains flexible across many game types and platforms. Unreal Engine is especially compelling for high-end real-time visuals, cinematic work and team
+- [](https://www.thecreativevault.co/comparisons/unreal-engine-vs-godot/): Unreal Engine is built for ambitious real-time visuals and large integrated productions. Godot is attractive for lightweight, open-source development where
+
+## More
+
+- [Search the full library](https://www.thecreativevault.co/): filter by category, price and platform; e.g. https://www.thecreativevault.co/?q=blender or https://www.thecreativevault.co/?price=Free
+- [Explore](https://www.thecreativevault.co/explore/): every category, guide and quick list
+- [Weekly Drip](https://www.thecreativevault.co/weekly-drip/): a weekly selection of creative videos
+- [Ellis Ricketts](https://www.ellisricketts.com/): the curator
+- [Ricketts University](https://rickettsuniversity.com/): online, non-accredited school of arts founded by Ellis Ricketts

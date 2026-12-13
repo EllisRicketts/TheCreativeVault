@@ -95,6 +95,7 @@
         specRow("Tags", (r.tags || []).slice(0, 10)) +
         specRow("Open source", r.openSource ? "Yes" : "") +
         specRow("Website", host) +
+        specRow("Link checked", r.verifiedOn) +
       '</dl>' +
       '<div class="seo-detail-actions"><a class="seo-detail-visit" href="' + esc(r.website) + '" target="_blank" rel="noopener">Visit site ↗</a></div>';
 

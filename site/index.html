@@ -75,7 +75,9 @@
         "name": "The Creative Vault",
         "description": "A hand-picked library of creative software, assets, marketplaces, grants and AI tools.",
         "inLanguage": "en-GB",
-        "publisher": { "@id": "https://www.thecreativevault.co/#ellis" },
+        "publisher": {
+          "@id": "https://www.thecreativevault.co/#organization"
+        },
         "potentialAction": {
           "@type": "SearchAction",
           "target": {
@@ -86,21 +88,37 @@
         }
       },
       {
-        "@type": "Person",
-        "@id": "https://www.thecreativevault.co/#ellis",
-        "name": "Ellis Ricketts",
+        "@type": "Organization",
+        "@id": "https://www.thecreativevault.co/#organization",
+        "name": "The Creative Vault",
         "url": "https://www.thecreativevault.co/",
+        "logo": {
+          "@type": "ImageObject",
+          "url": "https://www.thecreativevault.co/images/logos/cv-main-logo.png"
+        },
+        "description": "A hand-picked library of creative software, assets, marketplaces, grants and AI tools.",
         "email": "ellisricketts3d@gmail.com",
-        "jobTitle": "Graphic and web designer",
-        "image": "https://www.thecreativevault.co/images/avatars/ellis-ricketts-avatar-256.png"
+        "founder": {
+          "@id": "https://www.ellisricketts.com/#person"
+        }
+      },
+      {
+        "@type": "Person",
+        "@id": "https://www.ellisricketts.com/#person",
+        "name": "Ellis Ricketts",
+        "url": "https://www.ellisricketts.com/"
       },
       {
         "@type": "CollectionPage",
         "@id": "https://www.thecreativevault.co/#page",
         "url": "https://www.thecreativevault.co/",
         "name": "Curated Creative Tools & Resources",
-        "isPartOf": { "@id": "https://www.thecreativevault.co/#website" },
-        "creator": { "@id": "https://www.thecreativevault.co/#ellis" },
+        "isPartOf": {
+          "@id": "https://www.thecreativevault.co/#website"
+        },
+        "creator": {
+          "@id": "https://www.ellisricketts.com/#person"
+        },
         "primaryImageOfPage": "https://www.thecreativevault.co/images/og-cover.png",
         "about": [
           "Game development tools",
@@ -112,7 +130,10 @@
           "AI tools for creators",
           "Public domain archives",
           "Freelancing resources"
-        ]
+        ],
+        "publisher": {
+          "@id": "https://www.thecreativevault.co/#organization"
+        }
       }
     ]
   }
@@ -522,6 +543,16 @@
       <a href="/guides/ai-tools-for-creators/"><span>AI Tools for Creators</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="/guides/game-development-resources/"><span>Game Development</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
       <a href="/categories/grants/"><span>Artist Grants &amp; Funding</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <!-- cv:topics -->
+      <a href="/guides/free-graphic-design-software/"><span>Free design software</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/free-3d-modeling-software/"><span>Free 3D software</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/free-music-production-software/"><span>Free music software</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/free-fonts/"><span>Free fonts</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/free-game-engines/"><span>Free game engines</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/free-textures-and-game-assets/"><span>Free textures and assets</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/free-stock-photos/"><span>Free stock photos</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <a href="/guides/grants-for-canadian-artists/"><span>Canadian arts funding</span><svg class="icon" aria-hidden="true"><use href="#i-arrow"/></svg></a>
+      <!-- /cv:topics -->
     </div>
   </section>
 

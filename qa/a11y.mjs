@@ -5,7 +5,9 @@ import { readFileSync } from "node:fs";
 import { createRequire } from "node:module";
 const axe = readFileSync(createRequire(import.meta.url).resolve("axe-core/axe.min.js"), "utf8");
 const base = (process.argv[2] || "http://localhost:4173").replace(/\/$/, "");
-const routes = ["/", "/explore/", "/weekly-drip/", "/comparisons/", "/comparisons/blender-vs-maya/", "/categories/3d-cad/", "/guides/3d-tools/", "/my-vault/"];
+const routes = ["/", "/explore/", "/weekly-drip/", "/comparisons/", "/comparisons/blender-vs-maya/", "/categories/3d-cad/", "/guides/3d-tools/", "/my-vault/",
+  /* 2026-12 discovery pass: a topic page, the grants table, a fully listed category. */
+  "/guides/free-graphic-design-software/", "/guides/grants-for-canadian-artists/", "/categories/learning/"];
 const browser = await chromium.launch();
 let total = 0;
 for (const theme of ["light", "dark"]) {

@@ -812,6 +812,7 @@
         specRow("Category", (r.categories || []).slice(0, 6)) +
         specRow("Best for", (r.bestFor || []).slice(0, 6)) +
         specRow("Website", r._host) +
+        specRow("Link checked", r.verifiedOn) +
       "</dl>" +
 
       (related.length
