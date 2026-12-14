@@ -417,6 +417,43 @@
     "lastReviewed": "2026-07-08"
   },
   {
+    "id": "learning-frontendatlas",
+    "title": "FrontendAtlas",
+    "shortName": "FrontendAtlas",
+    "company": "FrontendAtlas",
+    "website": "https://frontendatlas.com/",
+    "category": "Learning",
+    "categoryId": "learning",
+    "subcategories": [
+      "Code and AI Education"
+    ],
+    "type": "Learning Resource",
+    "shortDescription": "Frontend interview practice: JavaScript, React, Angular and Vue coding exercises, concept questions and study plans.",
+    "longDescription": "FrontendAtlas is included in The Creative Vault as a learning resource. Frontend interview practice: JavaScript, React, Angular and Vue coding exercises, concept questions and study plans.",
+    "price": "Freemium",
+    "pricingModel": "Freemium",
+    "tags": [
+      "Learning",
+      "Code and AI Education",
+      "Frontend",
+      "JavaScript"
+    ],
+    "bestFor": [
+      "Code and AI Education",
+      "Creative education",
+      "Skill building"
+    ],
+    "platforms": [
+      "Browser"
+    ],
+    "rating": 4.4,
+    "popularity": 70,
+    "openSource": false,
+    "featured": false,
+    "editorPick": false,
+    "verified": false
+  },
+  {
     "id": "learning-learn-prompting",
     "title": "Learn Prompting",
     "shortName": "Learn Prompting",
